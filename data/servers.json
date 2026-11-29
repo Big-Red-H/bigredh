@@ -93,7 +93,8 @@
   "last_seen": "2026-11-29",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "Hotline 2.0",
   "port": 5500
@@ -561,7 +562,8 @@
   "last_seen": "2026-11-29",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "YuGiOh City Hotline server",
   "port": 5500
@@ -937,8 +939,6 @@
   "host": "51.81.187.57",
   "last_seen": "2026-11-29",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "Hot Shots Golf Fans",
@@ -1078,7 +1078,8 @@
   "last_seen": "2026-11-29",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "Bob Kiwi's House",
   "port": 5500,

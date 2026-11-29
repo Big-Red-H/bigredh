@@ -1,20 +1,15 @@
 {
- "checked_at": "2026-11-28T00:07:48Z",
+ "checked_at": "2026-11-29T00:09:46Z",
  "servers": {
   "104.200.25.130:5500": {
    "listed": true,
    "online": true,
    "users": 0
   },
-  "109.205.192.195:5500": {
-   "listed": true,
-   "online": false,
-   "users": 3
-  },
   "129.146.246.38:5500": {
    "listed": true,
    "online": true,
-   "users": 1
+   "users": 0
   },
   "130.62.225.57:5500": {
    "listed": true,
@@ -34,6 +29,11 @@
   "139.162.249.62:5500": {
    "listed": true,
    "online": true,
+   "users": 0
+  },
+  "148.75.172.147:5500": {
+   "listed": true,
+   "online": false,
    "users": 0
   },
   "15.204.113.251:5500": {
@@ -94,7 +94,7 @@
   "168.119.164.202:5500": {
    "listed": true,
    "online": true,
-   "users": 2
+   "users": 3
   },
   "173.230.150.122:5500": {
    "listed": true,
@@ -154,7 +154,7 @@
   "192.81.129.7:5500": {
    "listed": true,
    "online": true,
-   "users": 0
+   "users": 1
   },
   "192.81.133.87:5500": {
    "listed": true,
@@ -259,12 +259,12 @@
   "50.65.99.228:8888": {
    "listed": true,
    "online": true,
-   "users": 2
+   "users": 3
   },
   "50.65.99.228:9999": {
    "listed": true,
    "online": true,
-   "users": 2
+   "users": 4
   },
   "51.222.143.78:5500": {
    "listed": true,
@@ -304,22 +304,17 @@
   "62.116.228.143:5500": {
    "listed": true,
    "online": true,
-   "users": 8
+   "users": 6
   },
   "64.99.118.65:5500": {
    "listed": true,
    "online": true,
-   "users": 1
+   "users": 6
   },
   "66.209.184.244:5500": {
    "listed": true,
    "online": false,
    "users": 2
-  },
-  "71.172.38.20:5500": {
-   "listed": true,
-   "online": true,
-   "users": 37
   },
   "72.211.238.1:5500": {
    "listed": true,
@@ -339,14 +334,9 @@
   "74.208.191.206:5500": {
    "listed": true,
    "online": true,
-   "users": 5
+   "users": 6
   },
   "76.169.2.55:5500": {
-   "listed": true,
-   "online": true,
-   "users": 0
-  },
-  "76.210.4.7:5500": {
    "listed": true,
    "online": true,
    "users": 0
@@ -359,7 +349,7 @@
   "85.214.130.218:5500": {
    "listed": true,
    "online": true,
-   "users": 2
+   "users": 3
   },
   "96.126.101.62:5500": {
    "listed": true,
@@ -369,9 +359,9 @@
  },
  "trackers": {
   "hltracker.com": {
-   "error": null,
-   "ok": true,
-   "servers": 76
+   "error": "timed out",
+   "ok": false,
+   "servers": 0
   },
   "hotline.kicks-ass.net": {
    "error": null,

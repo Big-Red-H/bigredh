@@ -92,8 +92,6 @@
   "host": "129.146.246.38",
   "last_seen": "2026-11-29",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "Hotline 2.0",
@@ -145,7 +143,8 @@
   "last_seen": "2026-11-29",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "Twin Peaks Fans",
   "port": 5500
@@ -187,7 +186,8 @@
   "last_seen": "2026-11-29",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "Alien Arena FPS Fans",
   "port": 5500
@@ -281,8 +281,6 @@
   "host": "15.204.93.91",
   "last_seen": "2026-11-29",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "Palm Fans Hotline server",
@@ -347,7 +345,8 @@
   "last_seen": "2026-11-29",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "RPG Maker Fans Hotline server",
   "port": 5500
@@ -359,7 +358,8 @@
   "last_seen": "2026-11-29",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "Gimp Fans Hotline server",
   "port": 5500
@@ -384,7 +384,8 @@
   "last_seen": "2026-11-29",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "Vectrex City Hotline server",
   "port": 5500
@@ -583,7 +584,8 @@
   "last_seen": "2026-11-29",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "The Apple Media Archive",
   "port": 5500
@@ -716,7 +718,8 @@
   "last_seen": "2026-11-29",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "CanDo for the Amiga",
   "port": 5500
@@ -792,7 +795,8 @@
   "last_seen": "2026-11-29",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "Phantasm Phans Hotline server",
   "port": 5500
@@ -804,7 +808,8 @@
   "last_seen": "2026-11-29",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "Revolt Fans Hotline server",
   "port": 5500
@@ -943,8 +948,6 @@
   "host": "51.81.220.75",
   "last_seen": "2026-11-29",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "TRON Fans Hotline server",
@@ -1088,7 +1091,8 @@
   "last_seen": "2026-11-29",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "Mac Bolo Hotline server",
   "port": 5500

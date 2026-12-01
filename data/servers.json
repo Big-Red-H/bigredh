@@ -67,8 +67,7 @@
   "last_seen": "2026-12-01",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "Hotline 2.0",
   "port": 5500
@@ -258,8 +257,7 @@
   "last_seen": "2026-12-01",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "Palm Fans Hotline server",
   "port": 5500
@@ -309,7 +307,8 @@
   "host": "168.119.164.202",
   "last_seen": "2026-12-01",
   "listed_by": [
-   "tracker.preterhuman.net"
+   "hotline.kicks-ass.net",
+   "saddle.dyndns.org"
   ],
   "name": "Chatonly.org",
   "port": 5500
@@ -430,8 +429,7 @@
   "last_seen": "2026-12-01",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "Apple ][ Fans",
   "port": 5500
@@ -520,7 +518,8 @@
   "host": "202.128.66.10",
   "last_seen": "2026-12-01",
   "listed_by": [
-   "tracker.preterhuman.net"
+   "hotline.kicks-ass.net",
+   "saddle.dyndns.org"
   ],
   "name": "Armageddon Server",
   "port": 5500
@@ -532,8 +531,7 @@
   "last_seen": "2026-12-01",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "YuGiOh City Hotline server",
   "port": 5500
@@ -705,8 +703,7 @@
   "last_seen": "2026-12-01",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "Carrier Command Hotline server",
   "port": 5500
@@ -897,8 +894,7 @@
   "last_seen": "2026-12-01",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "Empire Directory",
   "port": 5500
@@ -909,7 +905,8 @@
   "host": "51.81.187.57",
   "last_seen": "2026-12-01",
   "listed_by": [
-   "tracker.preterhuman.net"
+   "hotline.kicks-ass.net",
+   "saddle.dyndns.org"
   ],
   "name": "Hot Shots Golf Fans",
   "port": 5500
@@ -921,8 +918,7 @@
   "last_seen": "2026-12-01",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "TRON Fans Hotline server",
   "port": 5500,
@@ -1047,7 +1043,8 @@
   "host": "73.163.202.118",
   "last_seen": "2026-12-01",
   "listed_by": [
-   "tracker.preterhuman.net"
+   "hotline.kicks-ass.net",
+   "saddle.dyndns.org"
   ],
   "name": "Bob Kiwi's House",
   "port": 5500,

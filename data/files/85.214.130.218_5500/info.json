@@ -1,11 +1,11 @@
 {
- "bytes": 8316919,
+ "bytes": 8883107,
  "files": 1,
- "fingerprint": "5b27e285989ed7a5cd81e6a924fff06a8184574e7479c83ca71fb2251dbeacdc",
+ "fingerprint": "fda49636d1eac08b7106dc4d8a7fd52ba904b16b377602dd86212d0d5be9f891",
  "folders": 4,
- "indexed_at": "2026-10-01T14:06:28Z",
+ "indexed_at": "2026-12-01T15:09:06Z",
  "name": "HeidrunsInn",
- "seconds": 2,
+ "seconds": 7,
  "server": "85.214.130.218:5500",
  "status": "ok"
 }

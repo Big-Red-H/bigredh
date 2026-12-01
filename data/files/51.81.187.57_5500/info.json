@@ -3,9 +3,10 @@
  "files": 93,
  "fingerprint": "6386c520b2c1ca66e12c67617183e5cd863cc89349c017757cddd561682fea20",
  "folders": 8,
- "indexed_at": "2026-10-01T14:03:04Z",
+ "indexed_at": "2026-12-01T15:06:12Z",
  "name": "Hot Shots Golf Fans",
- "seconds": 1,
+ "seconds": 9,
  "server": "51.81.187.57:5500",
- "status": "ok"
+ "status": "ok",
+ "unchanged_since": "2026-10-01T14:03:04Z"
 }

@@ -1,14 +1,14 @@
 {
- "bytes": 1157881357,
- "files": 96,
- "fingerprint": "fa826c9fa74a2c27f278b9dbd12932432284e4efcc1f60ec4996b2eda322a448",
- "folders": 9,
- "indexed_at": "2026-10-01T14:06:20Z",
+ "bytes": 1424916566,
+ "files": 182,
+ "fingerprint": "6a5e3354ae1da8480788e57ade2dd304bb3c1fb70e5e179c6bd11424e9a79a6e",
+ "folders": 14,
+ "indexed_at": "2026-12-01T15:03:02Z",
  "name": "Hollywood Dev Fans",
  "previous_addresses": [
   "74.207.245.110:5500"
  ],
- "seconds": 1,
+ "seconds": 16,
  "server": "40.160.151.241:5500",
  "status": "ok"
 }

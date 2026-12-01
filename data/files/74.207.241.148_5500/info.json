@@ -1,11 +1,11 @@
 {
- "bytes": 88163404,
- "files": 18,
- "fingerprint": "6ba8147899cf729daa25d377ce9fc371547f1f2911b78253cb767a039b7d8d9f",
+ "bytes": 88165928,
+ "files": 19,
+ "fingerprint": "3eb2e7f1a9b07cab5ddc1673ff6dede42c8c2eb87fc59f69cddef99b61a5f5d0",
  "folders": 2,
- "indexed_at": "2026-10-01T14:05:50Z",
+ "indexed_at": "2026-12-01T15:08:44Z",
  "name": "Mac Bolo Hotline server",
- "seconds": 0,
+ "seconds": 3,
  "server": "74.207.241.148:5500",
  "status": "ok"
 }

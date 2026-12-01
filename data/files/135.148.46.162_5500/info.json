@@ -1,11 +1,11 @@
 {
- "bytes": 240025615,
- "files": 31,
- "fingerprint": "99b01a3ed2a05f22853a93ea9b90be6019eaa2610699dd28a634f2d94e1d3546",
- "folders": 9,
- "indexed_at": "2026-09-29T04:12:29Z",
+ "bytes": 6931121832,
+ "files": 109,
+ "fingerprint": "d412697505553191f3b7e076439f21a2122f8a0fecb7243ed48e22bd78caa7d7",
+ "folders": 19,
+ "indexed_at": "2026-12-01T15:00:32Z",
  "name": "Apple Newton Development Tools",
- "seconds": 1,
+ "seconds": 20,
  "server": "135.148.46.162:5500",
  "status": "ok"
 }

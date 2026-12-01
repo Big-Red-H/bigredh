@@ -3,9 +3,10 @@
  "files": 293,
  "fingerprint": "8fd951898abe9b7c2b78107d1916b09474d90b84ed5e4b74573d62fc02ba1f38",
  "folders": 90,
- "indexed_at": "2026-10-01T14:02:05Z",
+ "indexed_at": "2026-12-01T15:05:14Z",
  "name": "Emulators 4 Macs Hotline server",
- "seconds": 9,
+ "seconds": 91,
  "server": "45.79.82.77:5500",
- "status": "ok"
+ "status": "ok",
+ "unchanged_since": "2026-10-01T14:02:05Z"
 }

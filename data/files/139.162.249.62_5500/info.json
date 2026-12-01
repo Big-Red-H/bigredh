@@ -3,9 +3,10 @@
  "files": 16,
  "fingerprint": "354c6237ed38fed221b1f5105b5923379c5d5c2e2ac5fa413a6f4931fa7e3b1b",
  "folders": 6,
- "indexed_at": "2026-10-01T14:00:35Z",
+ "indexed_at": "2026-12-01T15:00:33Z",
  "name": "Twin Peaks Fans",
- "seconds": 2,
+ "seconds": 9,
  "server": "139.162.249.62:5500",
- "status": "ok"
+ "status": "ok",
+ "unchanged_since": "2026-10-01T14:00:35Z"
 }

@@ -1,11 +1,11 @@
 {
- "bytes": 43051464803,
- "files": 9895,
- "fingerprint": "ca2fd9fe2c453ac3354351ecfd1a4bc096beff1f673db01021cd4aaf10596fe1",
- "folders": 221,
- "indexed_at": "2026-10-01T14:00:35Z",
+ "bytes": 45845453333,
+ "files": 10546,
+ "fingerprint": "4bb51e32a804527b971f3daf2c4723f6915ffd71e51f66e7b5537ea766eefa95",
+ "folders": 238,
+ "indexed_at": "2026-12-01T15:00:32Z",
  "name": "Amiga City Hotline server",
- "seconds": 27,
+ "seconds": 240,
  "server": "15.204.113.251:5500",
  "status": "ok"
 }

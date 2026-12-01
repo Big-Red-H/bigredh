@@ -4,6 +4,8 @@
  "fingerprint": "3fe64fb28dc2324fb9591436a9d6d796331e649d1f1d8bf85fb912b8eeedf26f",
  "folders": 110,
  "indexed_at": "2026-09-29T04:03:09Z",
+ "last_attempt": "2026-12-01T15:03:03Z",
+ "last_error": "connection closed",
  "name": "The Mobius Strip",
  "seconds": 18,
  "server": "24.6.82.54:5500",

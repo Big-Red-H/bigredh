@@ -3,9 +3,10 @@
  "files": 11,
  "fingerprint": "7917bf680e15a6bfd9c07073efaa109237f1f9abc86e3fd021d397ad26773a79",
  "folders": 1,
- "indexed_at": "2026-10-01T14:06:24Z",
+ "indexed_at": "2026-12-01T15:08:55Z",
  "name": "The Domain of Dubs",
- "seconds": 0,
+ "seconds": 3,
  "server": "76.169.2.55:5500",
- "status": "ok"
+ "status": "ok",
+ "unchanged_since": "2026-10-01T14:06:24Z"
 }

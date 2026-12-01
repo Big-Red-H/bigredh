@@ -1,11 +1,11 @@
 {
- "bytes": 11175059728,
- "files": 61,
- "fingerprint": "edde6330ad09811d90a822b5f8d0b8bdd58c2f3fa2633daba1ec40935c79d9f8",
- "folders": 10,
- "indexed_at": "2026-10-01T14:03:16Z",
+ "bytes": 11178905855,
+ "files": 64,
+ "fingerprint": "a2bf53715977d67c66a91b147575e4707fe07ce7242701d6d18d36dbfdbc33f2",
+ "folders": 11,
+ "indexed_at": "2026-12-01T15:06:29Z",
  "name": "Microsoft Bob Server",
- "seconds": 1,
+ "seconds": 12,
  "server": "51.81.35.250:5500",
  "status": "ok"
 }

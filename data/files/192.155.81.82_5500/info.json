@@ -3,9 +3,10 @@
  "files": 78,
  "fingerprint": "bbb702586eaaccb78860f226322a9984c223a6b3842443a74b2ff694d43921f8",
  "folders": 5,
- "indexed_at": "2026-10-01T14:01:05Z",
+ "indexed_at": "2026-12-01T15:02:03Z",
  "name": "Nintendo VirtualBoy Fans",
- "seconds": 1,
+ "seconds": 6,
  "server": "192.155.81.82:5500",
- "status": "ok"
+ "status": "ok",
+ "unchanged_since": "2026-10-01T14:01:05Z"
 }

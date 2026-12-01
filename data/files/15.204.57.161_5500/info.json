@@ -3,9 +3,10 @@
  "files": 10661,
  "fingerprint": "ac10208b00c2011d0183f2b375270553a377745894bbdbd4aacb962d6e5ec47e",
  "folders": 39,
- "indexed_at": "2026-10-01T14:00:34Z",
+ "indexed_at": "2026-12-01T15:00:53Z",
  "name": "Mednafen City Hotline server",
- "seconds": 6,
+ "seconds": 40,
  "server": "15.204.57.161:5500",
- "status": "ok"
+ "status": "ok",
+ "unchanged_since": "2026-10-01T14:00:34Z"
 }

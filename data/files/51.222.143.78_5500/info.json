@@ -1,14 +1,14 @@
 {
- "bytes": 1561472679,
- "files": 24,
- "fingerprint": "935e4bafb5ca789c026425a82165fcbb1abb1f49f3a96ecaf20d03d5397f8072",
- "folders": 6,
- "indexed_at": "2026-10-01T14:01:56Z",
+ "bytes": 58732458579,
+ "files": 86,
+ "fingerprint": "420f8392807f9bf06565dce5af718d79fd463ae54ddce4bf810ae83e3df9b612",
+ "folders": 23,
+ "indexed_at": "2026-12-01T15:05:39Z",
  "name": "Windows XP City",
  "previous_addresses": [
   "45.56.94.175:5500"
  ],
- "seconds": 1,
+ "seconds": 24,
  "server": "51.222.143.78:5500",
  "status": "ok"
 }

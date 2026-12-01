@@ -1,11 +1,11 @@
 {
- "bytes": 6296705877,
- "files": 23,
- "fingerprint": "26d7e605ac4722a6e0f90f60ff4e5cce18fa0fc47330b39df50b54c15a26e8e9",
- "folders": 19,
- "indexed_at": "2026-10-01T14:01:39Z",
+ "bytes": 6296733325,
+ "files": 29,
+ "fingerprint": "20ef249f2fb81542ac8a11ea9634093065fdbcc16143999eca7646795734f0c3",
+ "folders": 21,
+ "indexed_at": "2026-12-01T15:04:32Z",
  "name": "Android City Hotline Server",
- "seconds": 2,
+ "seconds": 22,
  "server": "45.33.33.43:5500",
  "status": "ok"
 }

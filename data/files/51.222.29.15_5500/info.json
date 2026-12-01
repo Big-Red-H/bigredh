@@ -1,11 +1,11 @@
 {
- "bytes": 17685506543,
- "files": 33,
- "fingerprint": "44c24e6e43d4a0e769ab3d5de9c34611425a38d92154ab7b460e4357649ace89",
+ "bytes": 17695281966,
+ "files": 35,
+ "fingerprint": "7698d279f121866cc125418065d4411c454dcc4d6031fab2ef9dc43490033d1c",
  "folders": 14,
- "indexed_at": "2026-10-01T14:02:37Z",
+ "indexed_at": "2026-12-01T15:05:49Z",
  "name": "GTA Fans",
- "seconds": 2,
+ "seconds": 15,
  "server": "51.222.29.15:5500",
  "status": "ok"
 }

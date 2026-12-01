@@ -1,11 +1,11 @@
 {
- "bytes": 9771071463,
+ "bytes": 9771083962,
  "files": 77,
- "fingerprint": "81fa79796881f8207aed5f51281cc3ebf7bb02e308a0c739c0d3fbcddba03dc7",
+ "fingerprint": "902a28c643c135dde975f50d54e66fdb152fa5652a8f41acd329fd7c1c842a95",
  "folders": 22,
- "indexed_at": "2026-10-01T14:00:36Z",
+ "indexed_at": "2026-12-01T15:00:45Z",
  "name": "BeOS and Haiku Hotline Server",
- "seconds": 1,
+ "seconds": 23,
  "server": "15.204.118.233:5500",
  "status": "ok"
 }

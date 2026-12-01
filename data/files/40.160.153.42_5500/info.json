@@ -1,14 +1,14 @@
 {
- "bytes": 39665873,
- "files": 38,
- "fingerprint": "edd713ea456132af781b1cf07c1eecd44bdab9a14f624f53f588586ebe5aa818",
- "folders": 19,
- "indexed_at": "2026-10-01T14:02:00Z",
+ "bytes": 55027179,
+ "files": 50,
+ "fingerprint": "602f7d631a18cc220db6849514dd3066f6e3f00d41a1f81161f3600ce81e39f4",
+ "folders": 20,
+ "indexed_at": "2026-12-01T15:03:29Z",
  "name": "Mille Bornes Game Archives",
  "previous_addresses": [
   "45.79.111.176:5500"
  ],
- "seconds": 2,
+ "seconds": 21,
  "server": "40.160.153.42:5500",
  "status": "ok"
 }

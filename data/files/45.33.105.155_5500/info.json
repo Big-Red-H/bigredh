@@ -1,11 +1,11 @@
 {
- "bytes": 4389779010,
- "files": 219,
- "fingerprint": "78ab6605682c9460174f8596d6cb105a9b4c75e6ea22c34ef4709688c9e71296",
- "folders": 17,
- "indexed_at": "2026-10-01T14:01:35Z",
+ "bytes": 4389773451,
+ "files": 218,
+ "fingerprint": "e2d4670b4e4e27fef9fe3a900a33bd28927f84eeefe6ba89be1f5af02f7035a5",
+ "folders": 16,
+ "indexed_at": "2026-12-01T15:04:05Z",
  "name": "Go Players City",
- "seconds": 2,
+ "seconds": 17,
  "server": "45.33.105.155:5500",
  "status": "ok"
 }

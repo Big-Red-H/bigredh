@@ -3,9 +3,10 @@
  "files": 36,
  "fingerprint": "943cb018a2d878242d00fec916135133fe91ef6bc52ba6b5e10a1a27d52f11dc",
  "folders": 8,
- "indexed_at": "2026-10-01T14:00:37Z",
+ "indexed_at": "2026-12-01T15:00:44Z",
  "name": "Alien Arena FPS Fans",
- "seconds": 1,
+ "seconds": 9,
  "server": "15.204.118.138:5500",
- "status": "ok"
+ "status": "ok",
+ "unchanged_since": "2026-10-01T14:00:37Z"
 }

@@ -3,9 +3,10 @@
  "files": 25,
  "fingerprint": "3541daa29c940d5aac424a1ba85fe8e0c9be5f20d331f4e6e56e1b96f5a36931",
  "folders": 10,
- "indexed_at": "2026-10-01T14:02:02Z",
+ "indexed_at": "2026-12-01T15:05:04Z",
  "name": "Mastodon Hosting Hotline server",
- "seconds": 1,
+ "seconds": 11,
  "server": "45.79.115.32:5500",
- "status": "ok"
+ "status": "ok",
+ "unchanged_since": "2026-10-01T14:02:02Z"
 }

@@ -3,12 +3,13 @@
  "files": 52,
  "fingerprint": "bbf06f115f95ee91843a0e7f2ad9e515254ad4ca2e9bcb917df6c7361d84ec93",
  "folders": 11,
- "indexed_at": "2026-10-01T14:00:48Z",
+ "indexed_at": "2026-12-01T15:01:00Z",
  "name": "MegaMek Fans Hotline server",
  "previous_addresses": [
   "173.230.155.113:5500"
  ],
- "seconds": 1,
+ "seconds": 12,
  "server": "15.204.9.52:5500",
- "status": "ok"
+ "status": "ok",
+ "unchanged_since": "2026-10-01T14:00:48Z"
 }

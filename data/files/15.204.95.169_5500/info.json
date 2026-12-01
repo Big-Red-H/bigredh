@@ -1,11 +1,11 @@
 {
- "bytes": 261601591963,
- "files": 3860,
- "fingerprint": "0fe8704f4811b28101769f1b2e5fb3d09aab9b366b3cf1e3ff88c417d55020f3",
- "folders": 242,
- "indexed_at": "2026-10-01T14:00:45Z",
+ "bytes": 294387953337,
+ "files": 4204,
+ "fingerprint": "626408efddc9ed712d4f5301035590d82cae39a0df7fb3ffb226688c20981faa",
+ "folders": 253,
+ "indexed_at": "2026-12-01T15:01:17Z",
  "name": "Mac OsIX Hotline server",
- "seconds": 29,
+ "seconds": 254,
  "server": "15.204.95.169:5500",
  "status": "ok"
 }

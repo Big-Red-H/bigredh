@@ -3,9 +3,10 @@
  "files": 12,
  "fingerprint": "958aa4f48026f1a1abd846af4f81a2f8e43b3280535e2eb243affaf0bb33d12f",
  "folders": 4,
- "indexed_at": "2026-10-01T14:01:50Z",
+ "indexed_at": "2026-12-01T15:04:59Z",
  "name": "Carrier Command Hotline server",
- "seconds": 1,
+ "seconds": 5,
  "server": "45.33.51.51:5500",
- "status": "ok"
+ "status": "ok",
+ "unchanged_since": "2026-10-01T14:01:50Z"
 }

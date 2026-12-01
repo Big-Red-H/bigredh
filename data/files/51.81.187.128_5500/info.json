@@ -1,10 +1,11 @@
 {
- "bytes": 0,
- "files": 0,
- "folders": 0,
- "indexed_at": "2026-10-01T14:02:54Z",
+ "bytes": 3468343279,
+ "files": 105,
+ "fingerprint": "e62918158e6b45bbcc23963bcaa9eeeca9daf5a07db055bfe65354a8131a27df",
+ "folders": 33,
+ "indexed_at": "2026-12-01T15:06:09Z",
  "name": "Empire Directory",
- "seconds": 0,
+ "seconds": 34,
  "server": "51.81.187.128:5500",
  "status": "ok"
 }

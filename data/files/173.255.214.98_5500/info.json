@@ -3,9 +3,10 @@
  "files": 20,
  "fingerprint": "caa3d88bb342c4e0ca1880f29617125ce0d2929e0b67973fd39cb6a51691b781",
  "folders": 20,
- "indexed_at": "2026-10-01T14:00:57Z",
+ "indexed_at": "2026-12-01T15:01:50Z",
  "name": "Bomberman Fans Hotline server",
- "seconds": 1,
+ "seconds": 21,
  "server": "173.255.214.98:5500",
- "status": "ok"
+ "status": "ok",
+ "unchanged_since": "2026-10-01T14:00:57Z"
 }

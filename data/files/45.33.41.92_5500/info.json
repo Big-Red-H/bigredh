@@ -3,9 +3,10 @@
  "files": 86,
  "fingerprint": "bd46fbea8c384b15417855c45537cf2e5cd1b287b22c29cacb0fbe0ad1ba68b1",
  "folders": 12,
- "indexed_at": "2026-10-01T14:01:47Z",
+ "indexed_at": "2026-12-01T15:04:39Z",
  "name": "CanDo for the Amiga",
- "seconds": 1,
+ "seconds": 13,
  "server": "45.33.41.92:5500",
- "status": "ok"
+ "status": "ok",
+ "unchanged_since": "2026-10-01T14:01:47Z"
 }

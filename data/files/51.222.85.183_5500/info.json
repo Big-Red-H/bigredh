@@ -3,9 +3,10 @@
  "files": 7,
  "fingerprint": "5358e0956d944836930d556415555915a05a3ebbf0334ce81bfbe6b3acae7821",
  "folders": 2,
- "indexed_at": "2026-10-01T14:02:47Z",
+ "indexed_at": "2026-12-01T15:05:56Z",
  "name": "NovaServer BBS Hotline server",
- "seconds": 0,
+ "seconds": 3,
  "server": "51.222.85.183:5500",
- "status": "ok"
+ "status": "ok",
+ "unchanged_since": "2026-10-01T14:02:47Z"
 }

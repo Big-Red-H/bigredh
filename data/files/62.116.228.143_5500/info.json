@@ -1,11 +1,11 @@
 {
- "bytes": 242627597630,
- "files": 10345,
- "fingerprint": "e739619768f7e05cca2f738ef6e6e7697bc09a017f103e4988b95d7bc41870f8",
- "folders": 1557,
- "indexed_at": "2026-09-29T04:11:33Z",
+ "bytes": 242990032770,
+ "files": 10444,
+ "fingerprint": "b61c8be7038cca5b8c516fa5e26cf61a6a516ea92a836580706ec570c36842c3",
+ "folders": 1632,
+ "indexed_at": "2026-12-01T15:06:36Z",
  "name": "MacDomain",
- "seconds": 413,
+ "seconds": 1807,
  "server": "62.116.228.143:5500",
  "status": "ok"
 }

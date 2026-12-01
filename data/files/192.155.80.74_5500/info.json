@@ -3,9 +3,10 @@
  "files": 2411,
  "fingerprint": "fe260cc22d676aa16cde48452450a84818f437b1c6457266e0a43a3d65cfba1d",
  "folders": 10,
- "indexed_at": "2026-10-01T14:01:04Z",
+ "indexed_at": "2026-12-01T15:02:00Z",
  "name": "Apple ][ Fans",
- "seconds": 1,
+ "seconds": 13,
  "server": "192.155.80.74:5500",
- "status": "ok"
+ "status": "ok",
+ "unchanged_since": "2026-10-01T14:01:04Z"
 }

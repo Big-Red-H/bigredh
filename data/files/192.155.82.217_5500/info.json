@@ -3,9 +3,10 @@
  "files": 3223,
  "fingerprint": "6c8b56b86cb73a7dbac6f28d7851f0e884ed4a7b9ff10765e3c9aa0e4ec35594",
  "folders": 194,
- "indexed_at": "2026-10-01T14:01:08Z",
+ "indexed_at": "2026-12-01T15:02:04Z",
  "name": "Classic Macs OSX Hotline server",
- "seconds": 14,
+ "seconds": 195,
  "server": "192.155.82.217:5500",
- "status": "ok"
+ "status": "ok",
+ "unchanged_since": "2026-10-01T14:01:08Z"
 }

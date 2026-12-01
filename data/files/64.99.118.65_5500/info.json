@@ -3,9 +3,10 @@
  "files": 516,
  "fingerprint": "04b139270fe608a490e6b18a5f5fad626cef728fdaf2bf7882d909bbfa5c6afe",
  "folders": 111,
- "indexed_at": "2026-10-01T14:03:27Z",
+ "indexed_at": "2026-12-01T15:06:49Z",
  "name": "AnteL0pe's Abode",
- "seconds": 15,
+ "seconds": 114,
  "server": "64.99.118.65:5500",
- "status": "ok"
+ "status": "ok",
+ "unchanged_since": "2026-10-01T14:03:27Z"
 }

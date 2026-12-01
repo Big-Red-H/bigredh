@@ -1,11 +1,11 @@
 {
- "bytes": 244082298953,
- "files": 2513,
- "fingerprint": "c2e06ec59be6e71d0c3e8b65857451e755b810841986af5c9376c2b170aac3e0",
+ "bytes": 244626570447,
+ "files": 2534,
+ "fingerprint": "6d0a46352edf237feb06ad6eb563288c4cb580f803311a590d965fbaeeba3746",
  "folders": 228,
- "indexed_at": "2026-10-01T14:01:30Z",
+ "indexed_at": "2026-12-01T15:02:54Z",
  "name": "The Apple Media Archive",
- "seconds": 42,
+ "seconds": 391,
  "server": "23.95.32.112:5500",
  "status": "ok"
 }

@@ -1,11 +1,11 @@
 {
- "bytes": 274674447759,
- "files": 623,
- "fingerprint": "5688195965d25787aea62fd40deeef65616e111416b48e76b41771b71406a6c4",
+ "bytes": 260219748062,
+ "files": 614,
+ "fingerprint": "69b184751330c28f4517a417cc10093980667dbdfc83394b2fd6ef28dd91dd05",
  "folders": 61,
- "indexed_at": "2026-10-01T14:00:35Z",
+ "indexed_at": "2026-12-01T15:00:48Z",
  "name": "Sony PSP / PSVita Fans Archives",
- "seconds": 7,
+ "seconds": 62,
  "server": "15.204.249.60:5500",
  "status": "ok"
 }

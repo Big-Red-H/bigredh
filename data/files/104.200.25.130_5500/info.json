@@ -1,14 +1,14 @@
 {
- "bytes": 77991630,
- "files": 80,
- "fingerprint": "6cd4f703b2efcd5304ae79379ee5925bd6a00fd6edf1df6d9ea5352195377690",
+ "bytes": 78213702,
+ "files": 81,
+ "fingerprint": "6c9ed9d103664a439abe00bc1973c0f2888854da628771425e158379a831db03",
  "folders": 3,
- "indexed_at": "2026-10-01T14:00:35Z",
+ "indexed_at": "2026-12-01T15:00:32Z",
  "name": "Marisa's Apps Hotline Server",
  "previous_addresses": [
   "104.200.25.101:5500"
  ],
- "seconds": 0,
+ "seconds": 4,
  "server": "104.200.25.130:5500",
  "status": "ok"
 }

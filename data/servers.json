@@ -286,8 +286,6 @@
   "host": "168.119.164.202",
   "last_seen": "2026-12-02",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "Chatonly.org",
@@ -352,7 +350,8 @@
   "last_seen": "2026-12-02",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "Apple IIGS City Hotline server",
   "port": 5500
@@ -659,7 +658,8 @@
   "last_seen": "2026-12-02",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "Android City Hotline Server",
   "port": 5500
@@ -697,7 +697,8 @@
   "last_seen": "2026-12-02",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "SuperTux City Hotline server",
   "port": 5500
@@ -874,8 +875,6 @@
   "host": "51.81.187.128",
   "last_seen": "2026-12-02",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "Empire Directory",
@@ -887,8 +886,6 @@
   "host": "51.81.187.57",
   "last_seen": "2026-12-02",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "Hot Shots Golf Fans",
@@ -1027,8 +1024,6 @@
   "host": "73.163.202.118",
   "last_seen": "2026-12-02",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "Bob Kiwi's House",

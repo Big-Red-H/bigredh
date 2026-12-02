@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-01T00:08:59Z",
+ "checked_at": "2026-12-02T00:09:10Z",
  "servers": {
   "104.200.25.130:5500": {
    "listed": true,
@@ -9,7 +9,7 @@
   "129.146.246.38:5500": {
    "listed": true,
    "online": true,
-   "users": 1
+   "users": 0
   },
   "130.62.225.57:5500": {
    "listed": true,
@@ -94,7 +94,7 @@
   "168.119.164.202:5500": {
    "listed": true,
    "online": true,
-   "users": 2
+   "users": 3
   },
   "173.230.150.122:5500": {
    "listed": true,
@@ -179,7 +179,7 @@
   "23.95.32.112:5500": {
    "listed": true,
    "online": true,
-   "users": 0
+   "users": 1
   },
   "24.6.82.54:5500": {
    "listed": true,
@@ -309,22 +309,17 @@
   "62.116.228.143:5500": {
    "listed": true,
    "online": true,
-   "users": 4
+   "users": 6
   },
   "64.99.118.65:5500": {
    "listed": true,
    "online": true,
-   "users": 4
+   "users": 3
   },
   "66.209.184.244:5500": {
    "listed": true,
    "online": false,
    "users": 2
-  },
-  "72.211.238.1:5500": {
-   "listed": true,
-   "online": true,
-   "users": 1
   },
   "73.163.202.118:5500": {
    "listed": true,
@@ -339,7 +334,7 @@
   "74.208.191.206:5500": {
    "listed": true,
    "online": true,
-   "users": 6
+   "users": 5
   },
   "76.169.2.55:5500": {
    "listed": true,
@@ -358,8 +353,8 @@
   },
   "97.120.84.48:5500": {
    "listed": true,
-   "online": true,
-   "users": 1
+   "online": false,
+   "users": 0
   }
  },
  "trackers": {
@@ -371,17 +366,17 @@
   "hotline.kicks-ass.net": {
    "error": null,
    "ok": true,
-   "servers": 67
+   "servers": 66
   },
   "saddle.dyndns.org": {
    "error": null,
    "ok": true,
-   "servers": 67
+   "servers": 66
   },
   "tracker.preterhuman.net": {
    "error": null,
    "ok": true,
-   "servers": 71
+   "servers": 70
   }
  }
 }

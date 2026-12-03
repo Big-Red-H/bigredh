@@ -109,8 +109,7 @@
   "last_seen": "2026-12-03",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "Digital Obsession",
   "port": 5500,
@@ -192,8 +191,6 @@
   "host": "15.204.57.161",
   "last_seen": "2026-12-03",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "Mednafen City Hotline server",
@@ -221,8 +218,6 @@
   "host": "15.204.92.16",
   "last_seen": "2026-12-03",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "Hotline Tools for Unix",
@@ -261,8 +256,7 @@
   "last_seen": "2026-12-03",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "Newton City Hotline server",
   "port": 5500
@@ -273,8 +267,6 @@
   "host": "158.69.63.199",
   "last_seen": "2026-12-03",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "Opensim City File Archives",
@@ -325,8 +317,6 @@
   "host": "173.255.214.98",
   "last_seen": "2026-12-03",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "Bomberman Fans Hotline server",
@@ -352,8 +342,7 @@
   "last_seen": "2026-12-03",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "Apple IIGS City Hotline server",
   "port": 5500
@@ -486,8 +475,6 @@
   "host": "192.81.133.87",
   "last_seen": "2026-12-03",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "Emulator Fan Site",
@@ -538,8 +525,6 @@
   "host": "23.95.32.112",
   "last_seen": "2026-12-03",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "The Apple Media Archive",
@@ -551,8 +536,6 @@
   "host": "24.6.82.54",
   "last_seen": "2026-12-03",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "The Mobius Strip",
@@ -622,8 +605,6 @@
   "host": "40.160.47.85",
   "last_seen": "2026-12-03",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "Newton-re City Hotline server",
@@ -646,8 +627,6 @@
   "host": "45.33.105.155",
   "last_seen": "2026-12-03",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "Go Players City",
@@ -660,8 +639,7 @@
   "last_seen": "2026-12-03",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "Android City Hotline Server",
   "port": 5500
@@ -699,8 +677,7 @@
   "last_seen": "2026-12-03",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "SuperTux City Hotline server",
   "port": 5500
@@ -736,8 +713,6 @@
   "host": "45.79.82.77",
   "last_seen": "2026-12-03",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "Emulators 4 Macs Hotline server",
@@ -800,8 +775,7 @@
   "last_seen": "2026-12-03",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "MAJOR MAC BACKUP - BRONZE",
   "port": 7777
@@ -813,8 +787,7 @@
   "last_seen": "2026-12-03",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "MAJOR MAC BACKUP - SILVER",
   "port": 8888
@@ -826,8 +799,7 @@
   "last_seen": "2026-12-03",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "MAJOR MAC BACKUP - GOLD",
   "port": 9999
@@ -890,6 +862,8 @@
   "host": "51.81.187.57",
   "last_seen": "2026-12-03",
   "listed_by": [
+   "hotline.kicks-ass.net",
+   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "Hot Shots Golf Fans",
@@ -917,8 +891,6 @@
   "host": "51.81.35.250",
   "last_seen": "2026-12-03",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "Microsoft Bob Server",
@@ -954,8 +926,6 @@
   "host": "64.99.118.65",
   "last_seen": "2026-12-03",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "AnteL0pe's Abode",
@@ -1139,8 +1109,6 @@
   "host": "96.126.101.62",
   "last_seen": "2026-12-03",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "Phoca Phans Hotline server",

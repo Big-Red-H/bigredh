@@ -5,7 +5,10 @@
  "folders": 5,
  "indexed_at": "2026-10-01T14:00:58Z",
  "name": "PHPBB Hosting Hotline server",
+ "previous_addresses": [
+  "173.255.246.59:5500"
+ ],
  "seconds": 1,
- "server": "173.255.246.59:5500",
+ "server": "45.33.39.198:5500",
  "status": "ok"
 }

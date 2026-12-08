@@ -275,6 +275,8 @@
   "host": "168.119.164.202",
   "last_seen": "2026-12-08",
   "listed_by": [
+   "hotline.kicks-ass.net",
+   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "Chatonly.org",
@@ -486,6 +488,8 @@
   "host": "202.128.66.10",
   "last_seen": "2026-12-08",
   "listed_by": [
+   "hotline.kicks-ass.net",
+   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "Armageddon Server",
@@ -498,8 +502,7 @@
   "last_seen": "2026-12-08",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "YuGiOh City Hotline server",
   "port": 5500
@@ -878,6 +881,8 @@
   "host": "51.81.187.128",
   "last_seen": "2026-12-08",
   "listed_by": [
+   "hotline.kicks-ass.net",
+   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "Empire Directory",
@@ -1017,8 +1022,7 @@
   "last_seen": "2026-12-08",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "Test Pattern 6",
   "port": 5500
@@ -1029,7 +1033,8 @@
   "host": "73.163.202.118",
   "last_seen": "2026-12-08",
   "listed_by": [
-   "tracker.preterhuman.net"
+   "hotline.kicks-ass.net",
+   "saddle.dyndns.org"
   ],
   "name": "Bob Kiwi's House",
   "port": 5500,

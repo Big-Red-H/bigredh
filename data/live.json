@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-07T00:08:00Z",
+ "checked_at": "2026-12-08T00:07:46Z",
  "servers": {
   "104.200.25.130:5500": {
    "listed": true,
@@ -9,7 +9,7 @@
   "129.146.246.38:5500": {
    "listed": true,
    "online": true,
-   "users": 2
+   "users": 1
   },
   "130.62.225.57:5500": {
    "listed": true,
@@ -94,7 +94,7 @@
   "168.119.164.202:5500": {
    "listed": true,
    "online": true,
-   "users": 2
+   "users": 1
   },
   "173.230.150.122:5500": {
    "listed": true,
@@ -179,7 +179,7 @@
   "24.6.82.54:5500": {
    "listed": true,
    "online": true,
-   "users": 2
+   "users": 1
   },
   "40.160.151.241:5500": {
    "listed": true,
@@ -253,7 +253,7 @@
   },
   "50.65.99.228:1111": {
    "listed": true,
-   "online": false,
+   "online": true,
    "users": 2
   },
   "50.65.99.228:7777": {
@@ -263,13 +263,13 @@
   },
   "50.65.99.228:8888": {
    "listed": true,
-   "online": false,
-   "users": 5
+   "online": true,
+   "users": 1
   },
   "50.65.99.228:9999": {
    "listed": true,
-   "online": false,
-   "users": 4
+   "online": true,
+   "users": 1
   },
   "51.222.143.78:5500": {
    "listed": true,
@@ -304,22 +304,22 @@
   "62.116.228.143:5500": {
    "listed": true,
    "online": true,
-   "users": 4
+   "users": 6
   },
   "64.99.118.65:5500": {
    "listed": true,
    "online": true,
-   "users": 3
+   "users": 6
   },
   "66.209.184.244:5500": {
    "listed": true,
    "online": false,
-   "users": 3
+   "users": 5
   },
   "72.211.238.1:5500": {
    "listed": true,
    "online": true,
-   "users": 2
+   "users": 1
   },
   "73.163.202.118:5500": {
    "listed": true,
@@ -334,7 +334,7 @@
   "74.208.191.206:5500": {
    "listed": true,
    "online": true,
-   "users": 5
+   "users": 7
   },
   "76.169.2.55:5500": {
    "listed": true,
@@ -361,12 +361,12 @@
   "hotline.kicks-ass.net": {
    "error": null,
    "ok": true,
-   "servers": 65
+   "servers": 63
   },
   "saddle.dyndns.org": {
    "error": null,
    "ok": true,
-   "servers": 65
+   "servers": 63
   },
   "tracker.preterhuman.net": {
    "error": null,

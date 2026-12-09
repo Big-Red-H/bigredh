@@ -223,8 +223,6 @@
   "host": "15.204.93.91",
   "last_seen": "2026-12-09",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "Palm Fans Hotline server",
@@ -804,8 +802,6 @@
   "host": "50.65.99.228",
   "last_seen": "2026-12-09",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "MAJOR MAC BACKUP - BRONZE",
@@ -817,8 +813,6 @@
   "host": "50.65.99.228",
   "last_seen": "2026-12-09",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "MAJOR MAC BACKUP - SILVER",
@@ -830,8 +824,6 @@
   "host": "50.65.99.228",
   "last_seen": "2026-12-09",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "MAJOR MAC BACKUP - GOLD",
@@ -972,9 +964,19 @@
   "host": "66.209.184.244",
   "last_seen": "2026-12-09",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
+  ],
+  "name": "higher intellect",
+  "port": 5500
+ },
+ "66.209.184.90:5500": {
+  "description": "'Be curious always, for knowledge will not acquire you, you must acquire it.'  texts, rare and old operating systems, chat, etc. hl.preterhuman.net",
+  "first_seen": "2026-12-09",
+  "host": "66.209.184.90",
+  "last_seen": "2026-12-09",
+  "listed_by": [
+   "hotline.kicks-ass.net",
+   "saddle.dyndns.org"
   ],
   "name": "higher intellect",
   "port": 5500
@@ -996,8 +998,6 @@
   "host": "71.230.225.128",
   "last_seen": "2026-12-09",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "HCO3 Network Hotline Server",

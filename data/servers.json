@@ -33,7 +33,8 @@
   "last_seen": "2026-12-10",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "htln",
   "port": 5500
@@ -58,7 +59,8 @@
   "last_seen": "2026-12-10",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "Dreamcast Fans Hotline server",
   "port": 5500
@@ -96,7 +98,8 @@
   "last_seen": "2026-12-10",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "Digital Obsession",
   "port": 5500,
@@ -220,8 +223,6 @@
   "host": "15.204.93.91",
   "last_seen": "2026-12-10",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "Palm Fans Hotline server",
@@ -247,7 +248,8 @@
   "last_seen": "2026-12-10",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "Newton City Hotline server",
   "port": 5500
@@ -337,7 +339,8 @@
   "last_seen": "2026-12-10",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "Apple IIGS City Hotline server",
   "port": 5500
@@ -496,8 +499,6 @@
   "host": "23.239.3.187",
   "last_seen": "2026-12-10",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "YuGiOh City Hotline server",
@@ -644,7 +645,8 @@
   "last_seen": "2026-12-10",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "Android City Hotline Server",
   "port": 5500
@@ -655,8 +657,7 @@
   "host": "45.33.39.198",
   "last_seen": "2026-12-10",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "tracker.preterhuman.net"
   ],
   "name": "PHPBB Hosting Hotline server",
   "port": 5500,
@@ -697,7 +698,8 @@
   "last_seen": "2026-12-10",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "SuperTux City Hotline server",
   "port": 5500
@@ -773,7 +775,8 @@
   "last_seen": "2026-12-10",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "Dune Fans Hotline server",
   "port": 5500
@@ -795,8 +798,6 @@
   "host": "50.65.99.228",
   "last_seen": "2026-12-10",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "MAJOR MAC BACKUP - BRONZE",
@@ -808,8 +809,6 @@
   "host": "50.65.99.228",
   "last_seen": "2026-12-10",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "MAJOR MAC BACKUP - SILVER",
@@ -821,8 +820,6 @@
   "host": "50.65.99.228",
   "last_seen": "2026-12-10",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "MAJOR MAC BACKUP - GOLD",
@@ -897,8 +894,6 @@
   "host": "51.81.220.75",
   "last_seen": "2026-12-10",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "TRON Fans Hotline server",
@@ -997,8 +992,7 @@
   "host": "71.230.225.128",
   "last_seen": "2026-12-10",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "tracker.preterhuman.net"
   ],
   "name": "HCO3 Network Hotline Server",
   "port": 5500

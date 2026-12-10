@@ -33,8 +33,7 @@
   "last_seen": "2026-12-10",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "htln",
   "port": 5500
@@ -59,8 +58,7 @@
   "last_seen": "2026-12-10",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "Dreamcast Fans Hotline server",
   "port": 5500
@@ -98,8 +96,7 @@
   "last_seen": "2026-12-10",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "Digital Obsession",
   "port": 5500,
@@ -250,8 +247,7 @@
   "last_seen": "2026-12-10",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "Newton City Hotline server",
   "port": 5500
@@ -341,8 +337,7 @@
   "last_seen": "2026-12-10",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "Apple IIGS City Hotline server",
   "port": 5500
@@ -527,6 +522,8 @@
   "host": "23.95.32.112",
   "last_seen": "2026-12-10",
   "listed_by": [
+   "hotline.kicks-ass.net",
+   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "The Apple Media Archive",
@@ -647,8 +644,7 @@
   "last_seen": "2026-12-10",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "Android City Hotline Server",
   "port": 5500
@@ -660,8 +656,7 @@
   "last_seen": "2026-12-10",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "PHPBB Hosting Hotline server",
   "port": 5500,
@@ -702,8 +697,7 @@
   "last_seen": "2026-12-10",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "SuperTux City Hotline server",
   "port": 5500
@@ -779,8 +773,7 @@
   "last_seen": "2026-12-10",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "Dune Fans Hotline server",
   "port": 5500
@@ -1005,8 +998,7 @@
   "last_seen": "2026-12-10",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "HCO3 Network Hotline Server",
   "port": 5500

@@ -223,8 +223,6 @@
   "host": "15.204.93.91",
   "last_seen": "2026-12-10",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "Palm Fans Hotline server",
@@ -275,6 +273,8 @@
   "host": "168.119.164.202",
   "last_seen": "2026-12-10",
   "listed_by": [
+   "hotline.kicks-ass.net",
+   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "Chatonly.org",
@@ -486,6 +486,8 @@
   "host": "202.128.66.10",
   "last_seen": "2026-12-10",
   "listed_by": [
+   "hotline.kicks-ass.net",
+   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "Armageddon Server",
@@ -497,8 +499,6 @@
   "host": "23.239.3.187",
   "last_seen": "2026-12-10",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "YuGiOh City Hotline server",
@@ -657,8 +657,6 @@
   "host": "45.33.39.198",
   "last_seen": "2026-12-10",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "PHPBB Hosting Hotline server",
@@ -800,8 +798,6 @@
   "host": "50.65.99.228",
   "last_seen": "2026-12-10",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "MAJOR MAC BACKUP - BRONZE",
@@ -813,8 +809,6 @@
   "host": "50.65.99.228",
   "last_seen": "2026-12-10",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "MAJOR MAC BACKUP - SILVER",
@@ -826,8 +820,6 @@
   "host": "50.65.99.228",
   "last_seen": "2026-12-10",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "MAJOR MAC BACKUP - GOLD",
@@ -878,6 +870,8 @@
   "host": "51.81.187.128",
   "last_seen": "2026-12-10",
   "listed_by": [
+   "hotline.kicks-ass.net",
+   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "Empire Directory",
@@ -900,8 +894,6 @@
   "host": "51.81.220.75",
   "last_seen": "2026-12-10",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "TRON Fans Hotline server",
@@ -975,6 +967,18 @@
    "66.209.184.90:5500"
   ]
  },
+ "66.209.184.90:5500": {
+  "description": "'Be curious always, for knowledge will not acquire you, you must acquire it.'  texts, rare and old operating systems, chat, etc. hl.preterhuman.net",
+  "first_seen": "2026-12-10",
+  "host": "66.209.184.90",
+  "last_seen": "2026-12-10",
+  "listed_by": [
+   "hotline.kicks-ass.net",
+   "saddle.dyndns.org"
+  ],
+  "name": "higher intellect",
+  "port": 5500
+ },
  "68.185.72.92:5500": {
   "description": "",
   "first_seen": "2026-11-28",
@@ -992,8 +996,6 @@
   "host": "71.230.225.128",
   "last_seen": "2026-12-10",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "HCO3 Network Hotline Server",
@@ -1005,6 +1007,8 @@
   "host": "72.211.238.1",
   "last_seen": "2026-12-10",
   "listed_by": [
+   "hotline.kicks-ass.net",
+   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "Test Pattern 6",
@@ -1016,6 +1020,8 @@
   "host": "73.163.202.118",
   "last_seen": "2026-12-10",
   "listed_by": [
+   "hotline.kicks-ass.net",
+   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "Bob Kiwi's House",

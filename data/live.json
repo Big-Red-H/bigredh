@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-13T00:06:23Z",
+ "checked_at": "2026-12-13T00:08:38Z",
  "servers": {
   "104.200.25.130:5500": {
    "listed": true,
@@ -366,12 +366,12 @@
   "hotline.kicks-ass.net": {
    "error": null,
    "ok": true,
-   "servers": 69
+   "servers": 64
   },
   "saddle.dyndns.org": {
    "error": null,
    "ok": true,
-   "servers": 69
+   "servers": 64
   },
   "tracker.preterhuman.net": {
    "error": null,

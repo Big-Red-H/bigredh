@@ -524,8 +524,7 @@
   "last_seen": "2026-12-17",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "Lutris City Hotline server",
   "port": 5500
@@ -799,7 +798,8 @@
   "host": "50.65.99.228",
   "last_seen": "2026-12-17",
   "listed_by": [
-   "tracker.preterhuman.net"
+   "hotline.kicks-ass.net",
+   "saddle.dyndns.org"
   ],
   "name": "MAJOR MAC BACKUP - BRONZE",
   "port": 7777
@@ -810,7 +810,8 @@
   "host": "50.65.99.228",
   "last_seen": "2026-12-17",
   "listed_by": [
-   "tracker.preterhuman.net"
+   "hotline.kicks-ass.net",
+   "saddle.dyndns.org"
   ],
   "name": "MAJOR MAC BACKUP - SILVER",
   "port": 8888
@@ -1026,8 +1027,7 @@
   "last_seen": "2026-12-17",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "Bob Kiwi's House",
   "port": 5500,

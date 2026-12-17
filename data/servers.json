@@ -85,8 +85,7 @@
   "last_seen": "2026-12-17",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "Twin Peaks Fans",
   "port": 5500
@@ -211,8 +210,7 @@
   "last_seen": "2026-12-17",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "Hotline Tools for Unix",
   "port": 5500
@@ -302,8 +300,7 @@
   "last_seen": "2026-12-17",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "Gimp Fans Hotline server",
   "port": 5500
@@ -476,8 +473,7 @@
   "last_seen": "2026-12-17",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "Emulator Fan Site",
   "port": 5500
@@ -489,8 +485,7 @@
   "last_seen": "2026-12-17",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "Armageddon Server",
   "port": 5500
@@ -528,7 +523,8 @@
   "last_seen": "2026-12-17",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "Lutris City Hotline server",
   "port": 5500
@@ -661,6 +657,8 @@
   "host": "45.33.39.198",
   "last_seen": "2026-12-17",
   "listed_by": [
+   "hotline.kicks-ass.net",
+   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "PHPBB Hosting Hotline server",
@@ -753,8 +751,7 @@
   "last_seen": "2026-12-17",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "Phantasm Phans Hotline server",
   "port": 5500
@@ -766,8 +763,7 @@
   "last_seen": "2026-12-17",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "Revolt Fans Hotline server",
   "port": 5500
@@ -803,7 +799,8 @@
   "last_seen": "2026-12-17",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "MAJOR MAC BACKUP - BRONZE",
   "port": 7777
@@ -815,7 +812,8 @@
   "last_seen": "2026-12-17",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "MAJOR MAC BACKUP - SILVER",
   "port": 8888
@@ -827,7 +825,8 @@
   "last_seen": "2026-12-17",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "MAJOR MAC BACKUP - GOLD",
   "port": 9999
@@ -1034,7 +1033,8 @@
   "last_seen": "2026-12-17",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "Bob Kiwi's House",
   "port": 5500,
@@ -1076,8 +1076,7 @@
   "last_seen": "2026-12-17",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "The Domain of Dubs",
   "port": 5500

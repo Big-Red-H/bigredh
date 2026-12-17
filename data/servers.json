@@ -223,8 +223,6 @@
   "host": "15.204.93.91",
   "last_seen": "2026-12-17",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "Palm Fans Hotline server",
@@ -501,8 +499,6 @@
   "host": "23.239.3.187",
   "last_seen": "2026-12-17",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "YuGiOh City Hotline server",
@@ -528,7 +524,8 @@
   "last_seen": "2026-12-17",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "Lutris City Hotline server",
   "port": 5500
@@ -552,8 +549,6 @@
   "host": "24.6.82.54",
   "last_seen": "2026-12-17",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "The Mobius Strip",
@@ -802,8 +797,7 @@
   "host": "50.65.99.228",
   "last_seen": "2026-12-17",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "tracker.preterhuman.net"
   ],
   "name": "MAJOR MAC BACKUP - BRONZE",
   "port": 7777
@@ -814,8 +808,7 @@
   "host": "50.65.99.228",
   "last_seen": "2026-12-17",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "tracker.preterhuman.net"
   ],
   "name": "MAJOR MAC BACKUP - SILVER",
   "port": 8888
@@ -826,8 +819,6 @@
   "host": "50.65.99.228",
   "last_seen": "2026-12-17",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "MAJOR MAC BACKUP - GOLD",
@@ -902,8 +893,6 @@
   "host": "51.81.220.75",
   "last_seen": "2026-12-17",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "TRON Fans Hotline server",
@@ -1008,8 +997,6 @@
   "host": "71.230.225.128",
   "last_seen": "2026-12-17",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "HCO3 Network Hotline Server",
@@ -1035,7 +1022,8 @@
   "last_seen": "2026-12-17",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "Bob Kiwi's House",
   "port": 5500,

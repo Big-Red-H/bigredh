@@ -488,8 +488,6 @@
   "host": "202.128.66.10",
   "last_seen": "2026-12-18",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "Armageddon Server",
@@ -527,8 +525,7 @@
   "host": "23.92.25.139",
   "last_seen": "2026-12-18",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "tracker.preterhuman.net"
   ],
   "name": "Lutris City Hotline server",
   "port": 5500
@@ -792,7 +789,8 @@
   "last_seen": "2026-12-18",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "MAJOR MAC BACKUP - BRONZE",
   "port": 7777
@@ -804,7 +802,8 @@
   "last_seen": "2026-12-18",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "MAJOR MAC BACKUP - SILVER",
   "port": 8888
@@ -816,7 +815,8 @@
   "last_seen": "2026-12-18",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "MAJOR MAC BACKUP - GOLD",
   "port": 9999
@@ -866,8 +866,6 @@
   "host": "51.81.187.128",
   "last_seen": "2026-12-18",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "Empire Directory",
@@ -944,7 +942,8 @@
   "last_seen": "2026-12-18",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "AnteL0pe's Abode",
   "port": 5500
@@ -1019,8 +1018,7 @@
   "host": "73.163.202.118",
   "last_seen": "2026-12-18",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "tracker.preterhuman.net"
   ],
   "name": "Bob Kiwi's House",
   "port": 5500,

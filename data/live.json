@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-17T00:56:09Z",
+ "checked_at": "2026-12-18T00:08:13Z",
  "servers": {
   "104.200.25.130:5500": {
    "listed": true,
@@ -67,6 +67,11 @@
    "users": 0
   },
   "15.204.92.16:5500": {
+   "listed": true,
+   "online": true,
+   "users": 0
+  },
+  "15.204.93.91:5500": {
    "listed": true,
    "online": true,
    "users": 0
@@ -161,6 +166,11 @@
    "online": true,
    "users": 1
   },
+  "23.239.3.187:5500": {
+   "listed": true,
+   "online": true,
+   "users": 0
+  },
   "23.239.3.217:5500": {
    "listed": true,
    "online": true,
@@ -231,15 +241,25 @@
    "online": true,
    "users": 0
   },
+  "50.65.99.228:1111": {
+   "listed": true,
+   "online": true,
+   "users": 2
+  },
   "50.65.99.228:7777": {
    "listed": true,
    "online": false,
-   "users": 1
+   "users": 2
   },
   "50.65.99.228:8888": {
    "listed": true,
    "online": true,
-   "users": 13
+   "users": 15
+  },
+  "50.65.99.228:9999": {
+   "listed": true,
+   "online": true,
+   "users": 2
   },
   "51.222.143.78:5500": {
    "listed": true,
@@ -261,6 +281,11 @@
    "online": true,
    "users": 0
   },
+  "51.81.220.75:5500": {
+   "listed": true,
+   "online": true,
+   "users": 0
+  },
   "51.81.35.250:5500": {
    "listed": true,
    "online": true,
@@ -269,12 +294,12 @@
   "62.116.228.143:5500": {
    "listed": true,
    "online": true,
-   "users": 8
+   "users": 9
   },
   "64.99.118.65:5500": {
    "listed": true,
    "online": true,
-   "users": 2
+   "users": 5
   },
   "66.209.184.244:5500": {
    "listed": true,
@@ -306,6 +331,11 @@
    "online": true,
    "users": 0
   },
+  "82.33.17.156:5500": {
+   "listed": true,
+   "online": true,
+   "users": 0
+  },
   "85.214.130.218:5500": {
    "listed": true,
    "online": true,
@@ -326,17 +356,17 @@
   "hotline.kicks-ass.net": {
    "error": null,
    "ok": true,
-   "servers": 62
+   "servers": 58
   },
   "saddle.dyndns.org": {
    "error": null,
    "ok": true,
-   "servers": 62
+   "servers": 58
   },
   "tracker.preterhuman.net": {
    "error": null,
    "ok": true,
-   "servers": 58
+   "servers": 68
   }
  }
 }

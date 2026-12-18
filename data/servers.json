@@ -223,6 +223,8 @@
   "host": "15.204.93.91",
   "last_seen": "2026-12-18",
   "listed_by": [
+   "hotline.kicks-ass.net",
+   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "Palm Fans Hotline server",
@@ -499,6 +501,8 @@
   "host": "23.239.3.187",
   "last_seen": "2026-12-18",
   "listed_by": [
+   "hotline.kicks-ass.net",
+   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "YuGiOh City Hotline server",
@@ -524,8 +528,7 @@
   "last_seen": "2026-12-18",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "Lutris City Hotline server",
   "port": 5500
@@ -549,6 +552,8 @@
   "host": "24.6.82.54",
   "last_seen": "2026-12-18",
   "listed_by": [
+   "hotline.kicks-ass.net",
+   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "The Mobius Strip",
@@ -643,6 +648,8 @@
   "host": "45.33.39.198",
   "last_seen": "2026-12-18",
   "listed_by": [
+   "hotline.kicks-ass.net",
+   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "PHPBB Hosting Hotline server",
@@ -784,7 +791,8 @@
   "host": "50.65.99.228",
   "last_seen": "2026-12-18",
   "listed_by": [
-   "tracker.preterhuman.net"
+   "hotline.kicks-ass.net",
+   "saddle.dyndns.org"
   ],
   "name": "MAJOR MAC BACKUP - BRONZE",
   "port": 7777
@@ -795,7 +803,8 @@
   "host": "50.65.99.228",
   "last_seen": "2026-12-18",
   "listed_by": [
-   "tracker.preterhuman.net"
+   "hotline.kicks-ass.net",
+   "saddle.dyndns.org"
   ],
   "name": "MAJOR MAC BACKUP - SILVER",
   "port": 8888
@@ -806,7 +815,8 @@
   "host": "50.65.99.228",
   "last_seen": "2026-12-18",
   "listed_by": [
-   "tracker.preterhuman.net"
+   "hotline.kicks-ass.net",
+   "saddle.dyndns.org"
   ],
   "name": "MAJOR MAC BACKUP - GOLD",
   "port": 9999
@@ -880,6 +890,8 @@
   "host": "51.81.220.75",
   "last_seen": "2026-12-18",
   "listed_by": [
+   "hotline.kicks-ass.net",
+   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "TRON Fans Hotline server",
@@ -931,7 +943,8 @@
   "host": "64.99.118.65",
   "last_seen": "2026-12-18",
   "listed_by": [
-   "tracker.preterhuman.net"
+   "hotline.kicks-ass.net",
+   "saddle.dyndns.org"
   ],
   "name": "AnteL0pe's Abode",
   "port": 5500
@@ -982,6 +995,8 @@
   "host": "71.230.225.128",
   "last_seen": "2026-12-18",
   "listed_by": [
+   "hotline.kicks-ass.net",
+   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "HCO3 Network Hotline Server",
@@ -993,8 +1008,6 @@
   "host": "72.211.238.1",
   "last_seen": "2026-12-18",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "Test Pattern 6",
@@ -1007,8 +1020,7 @@
   "last_seen": "2026-12-18",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "Bob Kiwi's House",
   "port": 5500,

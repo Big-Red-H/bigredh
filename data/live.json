@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-19T00:09:24Z",
+ "checked_at": "2026-12-20T00:08:12Z",
  "servers": {
   "104.200.25.130:5500": {
    "listed": true,
@@ -14,7 +14,7 @@
   "130.62.225.57:5500": {
    "listed": true,
    "online": false,
-   "users": 1
+   "users": 0
   },
   "135.148.139.199:5500": {
    "listed": true,
@@ -94,7 +94,7 @@
   "168.119.164.202:5500": {
    "listed": true,
    "online": true,
-   "users": 2
+   "users": 1
   },
   "173.230.150.122:5500": {
    "listed": true,
@@ -181,6 +181,11 @@
    "online": true,
    "users": 0
   },
+  "24.6.82.54:5500": {
+   "listed": true,
+   "online": true,
+   "users": 2
+  },
   "40.160.151.241:5500": {
    "listed": true,
    "online": true,
@@ -243,23 +248,23 @@
   },
   "50.65.99.228:1111": {
    "listed": true,
-   "online": false,
+   "online": true,
    "users": 2
   },
   "50.65.99.228:7777": {
    "listed": true,
-   "online": false,
-   "users": 2
+   "online": true,
+   "users": 0
   },
   "50.65.99.228:8888": {
    "listed": true,
-   "online": false,
-   "users": 16
+   "online": true,
+   "users": 1
   },
   "50.65.99.228:9999": {
    "listed": true,
    "online": true,
-   "users": 3
+   "users": 0
   },
   "51.222.143.78:5500": {
    "listed": true,
@@ -294,17 +299,17 @@
   "62.116.228.143:5500": {
    "listed": true,
    "online": true,
-   "users": 9
+   "users": 5
   },
   "64.99.118.65:5500": {
    "listed": true,
    "online": true,
-   "users": 3
+   "users": 5
   },
   "66.209.184.244:5500": {
    "listed": true,
    "online": false,
-   "users": 3
+   "users": 2
   },
   "71.230.225.128:5500": {
    "listed": true,
@@ -324,7 +329,7 @@
   "74.208.191.206:5500": {
    "listed": true,
    "online": true,
-   "users": 8
+   "users": 6
   },
   "76.169.2.55:5500": {
    "listed": true,
@@ -339,7 +344,7 @@
   "85.214.130.218:5500": {
    "listed": true,
    "online": true,
-   "users": 2
+   "users": 3
   },
   "96.126.101.62:5500": {
    "listed": true,
@@ -356,17 +361,17 @@
   "hotline.kicks-ass.net": {
    "error": null,
    "ok": true,
-   "servers": 60
+   "servers": 68
   },
   "saddle.dyndns.org": {
    "error": null,
    "ok": true,
-   "servers": 60
+   "servers": 68
   },
   "tracker.preterhuman.net": {
    "error": null,
    "ok": true,
-   "servers": 68
+   "servers": 69
   }
  }
 }

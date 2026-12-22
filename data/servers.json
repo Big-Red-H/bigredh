@@ -698,6 +698,18 @@
   "name": "SuperTux City Hotline server",
   "port": 5500
  },
+ "45.56.84.209:5500": {
+  "description": "All the files in the AI City file area",
+  "first_seen": "2026-12-22",
+  "host": "45.56.84.209",
+  "last_seen": "2026-12-22",
+  "listed_by": [
+   "hotline.kicks-ass.net",
+   "saddle.dyndns.org"
+  ],
+  "name": "AI City Hotline server",
+  "port": 5500
+ },
  "45.79.115.32:5500": {
   "description": "All the files in the Mastodon Hosting file area",
   "first_seen": "2026-09-29",

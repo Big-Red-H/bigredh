@@ -70,8 +70,7 @@
   "last_seen": "2026-12-23",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "Apple Newton Development Tools",
   "port": 5500
@@ -138,8 +137,7 @@
   "last_seen": "2026-12-23",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "BeOS and Haiku Hotline Server",
   "port": 5500
@@ -151,8 +149,7 @@
   "last_seen": "2026-12-23",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "Sony PSP / PSVita Fans Archives",
   "port": 5500
@@ -164,8 +161,7 @@
   "last_seen": "2026-12-23",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "Mednafen City Hotline server",
   "port": 5500
@@ -177,8 +173,7 @@
   "last_seen": "2026-12-23",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "MegaMek Fans Hotline server",
   "port": 5500,
@@ -243,8 +238,7 @@
   "last_seen": "2026-12-23",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "Opensim City File Archives",
   "port": 5500
@@ -269,8 +263,7 @@
   "last_seen": "2026-12-23",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "RPG Maker Fans Hotline server",
   "port": 5500
@@ -294,8 +287,7 @@
   "last_seen": "2026-12-23",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "Bomberman Fans Hotline server",
   "port": 5500
@@ -307,8 +299,7 @@
   "last_seen": "2026-12-23",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "Vectrex City Hotline server",
   "port": 5500
@@ -490,8 +481,7 @@
   "last_seen": "2026-12-23",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "Android GamePlayer Club Hotline",
   "port": 5500
@@ -554,8 +544,7 @@
   "last_seen": "2026-12-23",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "Hollywood Dev Fans",
   "port": 5500,
@@ -652,8 +641,7 @@
   "last_seen": "2026-12-23",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "Carrier Command Hotline server",
   "port": 5500
@@ -690,8 +678,7 @@
   "last_seen": "2026-12-23",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "Mastodon Hosting Hotline server",
   "port": 5500
@@ -728,7 +715,8 @@
   "last_seen": "2026-12-23",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "Revolt Fans Hotline server",
   "port": 5500
@@ -882,8 +870,7 @@
   "last_seen": "2026-12-23",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "Microsoft Bob Server",
   "port": 5500
@@ -1013,8 +1000,7 @@
   "last_seen": "2026-12-23",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "Mac Bolo Hotline server",
   "port": 5500
@@ -1026,7 +1012,8 @@
   "last_seen": "2026-12-23",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "Hotline Central Hub",
   "port": 5500
@@ -1105,8 +1092,7 @@
   "last_seen": "2026-12-23",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "Phoca Phans Hotline server",
   "port": 5500

@@ -590,6 +590,19 @@
    "45.79.111.176:5500"
   ]
  },
+ "40.160.155.157:5500": {
+  "description": "All 2,200 files in the Classic Macs OSX file area",
+  "first_seen": "2026-12-24",
+  "host": "40.160.155.157",
+  "last_seen": "2026-12-24",
+  "listed_by": [
+   "hotline.kicks-ass.net",
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
+  ],
+  "name": "Classic Macs OSX Hotline server",
+  "port": 5500
+ },
  "40.160.47.85:5500": {
   "description": "All the files in the Newton-re City file area",
   "first_seen": "2026-10-27",

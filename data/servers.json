@@ -98,8 +98,7 @@
   "last_seen": "2026-12-24",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "Digital Obsession",
   "port": 5500,
@@ -326,8 +325,7 @@
   "last_seen": "2026-12-24",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "Apple IIGS City Hotline server",
   "port": 5500
@@ -400,19 +398,6 @@
    "tracker.preterhuman.net"
   ],
   "name": "Nintendo VirtualBoy Fans",
-  "port": 5500
- },
- "192.155.82.217:5500": {
-  "description": "All 2,200 files in the Classic Macs OSX file area",
-  "first_seen": "2026-09-29",
-  "host": "192.155.82.217",
-  "last_seen": "2026-12-24",
-  "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
-  ],
-  "name": "Classic Macs OSX Hotline server",
   "port": 5500
  },
  "192.155.84.58:5500": {
@@ -592,7 +577,7 @@
  },
  "40.160.155.157:5500": {
   "description": "All 2,200 files in the Classic Macs OSX file area",
-  "first_seen": "2026-12-24",
+  "first_seen": "2026-09-29",
   "host": "40.160.155.157",
   "last_seen": "2026-12-24",
   "listed_by": [
@@ -601,7 +586,10 @@
    "tracker.preterhuman.net"
   ],
   "name": "Classic Macs OSX Hotline server",
-  "port": 5500
+  "port": 5500,
+  "previous_addresses": [
+   "192.155.82.217:5500"
+  ]
  },
  "40.160.47.85:5500": {
   "description": "All the files in the Newton-re City file area",
@@ -988,8 +976,7 @@
   "last_seen": "2026-12-24",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "HCO3 Network Hotline Server",
   "port": 5500

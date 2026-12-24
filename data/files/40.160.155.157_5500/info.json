@@ -5,8 +5,11 @@
  "folders": 194,
  "indexed_at": "2026-12-01T15:02:04Z",
  "name": "Classic Macs OSX Hotline server",
+ "previous_addresses": [
+  "192.155.82.217:5500"
+ ],
  "seconds": 195,
- "server": "192.155.82.217:5500",
+ "server": "40.160.155.157:5500",
  "status": "ok",
  "unchanged_since": "2026-10-01T14:01:08Z"
 }

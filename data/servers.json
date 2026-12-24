@@ -1027,6 +1027,19 @@
   "name": "Mac Bolo Hotline server",
   "port": 5500
  },
+ "74.208.133.173:5500": {
+  "description": "Koingo Software - Classic Mac archive, chat and news.",
+  "first_seen": "2026-12-24",
+  "host": "74.208.133.173",
+  "last_seen": "2026-12-24",
+  "listed_by": [
+   "hotline.kicks-ass.net",
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
+  ],
+  "name": "Hotline Phoenix - Koingo",
+  "port": 5500
+ },
  "74.208.191.206:5500": {
   "description": "From VivaHX!, HLWiki, BigRedH, HLTracker and HLServer. :) Welcome home!",
   "first_seen": "2026-09-29",

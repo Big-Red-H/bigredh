@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-25T00:07:59Z",
+ "checked_at": "2026-12-26T00:11:18Z",
  "servers": {
   "104.200.25.130:5500": {
    "listed": true,
@@ -14,7 +14,7 @@
   "130.62.225.57:5500": {
    "listed": true,
    "online": false,
-   "users": 1
+   "users": 0
   },
   "135.148.139.199:5500": {
    "listed": true,
@@ -94,7 +94,7 @@
   "168.119.164.202:5500": {
    "listed": true,
    "online": true,
-   "users": 1
+   "users": 2
   },
   "173.230.150.122:5500": {
    "listed": true,
@@ -167,6 +167,11 @@
    "users": 0
   },
   "23.92.25.139:5500": {
+   "listed": true,
+   "online": true,
+   "users": 0
+  },
+  "23.95.32.112:5500": {
    "listed": true,
    "online": true,
    "users": 0
@@ -254,11 +259,11 @@
   "50.65.99.228:8888": {
    "listed": true,
    "online": true,
-   "users": 7
+   "users": 10
   },
   "50.65.99.228:9999": {
    "listed": true,
-   "online": true,
+   "online": false,
    "users": 8
   },
   "51.222.143.78:5500": {
@@ -299,22 +304,17 @@
   "64.99.118.65:5500": {
    "listed": true,
    "online": true,
-   "users": 7
+   "users": 5
   },
   "66.209.184.244:5500": {
    "listed": true,
    "online": false,
-   "users": 3
+   "users": 2
   },
   "71.230.225.128:5500": {
    "listed": true,
    "online": true,
-   "users": 1
-  },
-  "72.211.238.1:5500": {
-   "listed": true,
-   "online": true,
-   "users": 1
+   "users": 0
   },
   "73.163.202.118:5500": {
    "listed": true,
@@ -334,12 +334,17 @@
   "74.208.191.206:5500": {
    "listed": true,
    "online": true,
-   "users": 9
+   "users": 7
   },
   "76.169.2.55:5500": {
    "listed": true,
    "online": true,
    "users": 0
+  },
+  "85.214.130.218:5500": {
+   "listed": true,
+   "online": true,
+   "users": 2
   },
   "96.126.101.62:5500": {
    "listed": true,
@@ -364,9 +369,9 @@
    "servers": 71
   },
   "tracker.preterhuman.net": {
-   "error": "timed out",
-   "ok": false,
-   "servers": 0
+   "error": null,
+   "ok": true,
+   "servers": 58
   }
  }
 }

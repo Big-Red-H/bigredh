@@ -1099,6 +1099,17 @@
   "name": "Pitbull Test Server",
   "port": 5800
  },
+ "79.136.47.9:5500": {
+  "description": "The Sunset Archive",
+  "first_seen": "2026-12-26",
+  "host": "79.136.47.9",
+  "last_seen": "2026-12-26",
+  "listed_by": [
+   "tracker.preterhuman.net"
+  ],
+  "name": "Sunset",
+  "port": 5500
+ },
  "82.33.17.156:5500": {
   "description": "A Classic Macintosh focused Hotline server, drop-in and say hello ** Now with added Dogcow **. Powered by Mobius and Mobius GPT Bot.",
   "first_seen": "2026-09-29",

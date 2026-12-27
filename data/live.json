@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-27T00:08:11Z",
+ "checked_at": "2026-12-27T00:44:42Z",
  "servers": {
   "104.200.25.130:5500": {
    "listed": true,
@@ -34,7 +34,7 @@
   "139.162.249.62:5500": {
    "listed": true,
    "online": true,
-   "users": 0
+   "users": 1
   },
   "148.75.172.147:5500": {
    "listed": true,
@@ -99,7 +99,7 @@
   "168.119.164.202:5500": {
    "listed": true,
    "online": true,
-   "users": 1
+   "users": 2
   },
   "173.230.150.122:5500": {
    "listed": true,
@@ -299,7 +299,7 @@
   "64.99.118.65:5500": {
    "listed": true,
    "online": true,
-   "users": 2
+   "users": 5
   },
   "66.209.184.244:5500": {
    "listed": true,
@@ -309,7 +309,7 @@
   "71.230.225.128:5500": {
    "listed": true,
    "online": true,
-   "users": 0
+   "users": 1
   },
   "73.163.202.118:5500": {
    "listed": true,
@@ -335,11 +335,6 @@
    "listed": true,
    "online": true,
    "users": 0
-  },
-  "79.136.47.9:5500": {
-   "listed": true,
-   "online": true,
-   "users": 1
   },
   "82.33.17.156:5500": {
    "listed": true,
@@ -376,7 +371,7 @@
   "tracker.preterhuman.net": {
    "error": null,
    "ok": true,
-   "servers": 73
+   "servers": 72
   }
  }
 }

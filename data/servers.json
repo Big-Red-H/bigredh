@@ -471,6 +471,19 @@
   "name": "Android GamePlayer Club Hotline",
   "port": 5500
  },
+ "23.239.6.7:5500": {
+  "description": "All the files in the TI99/4a City file area",
+  "first_seen": "2026-12-28",
+  "host": "23.239.6.7",
+  "last_seen": "2026-12-28",
+  "listed_by": [
+   "hotline.kicks-ass.net",
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
+  ],
+  "name": "TI99/4a Hotline server",
+  "port": 5500
+ },
  "23.92.25.139:5500": {
   "description": "All the files in the Lutris City file area",
   "first_seen": "2026-12-15",

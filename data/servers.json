@@ -85,7 +85,8 @@
   "last_seen": "2026-12-29",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "Twin Peaks Fans",
   "port": 5500
@@ -221,7 +222,8 @@
   "last_seen": "2026-12-29",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "Mac OsIX Hotline server",
   "port": 5500
@@ -285,7 +287,8 @@
   "last_seen": "2026-12-29",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "Gimp Fans Hotline server",
   "port": 5500
@@ -425,8 +428,7 @@
   "last_seen": "2026-12-29",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "Armageddon Server",
   "port": 5500
@@ -463,8 +465,6 @@
   "host": "23.239.6.7",
   "last_seen": "2026-12-29",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "TI99/4a Hotline server",
@@ -490,7 +490,8 @@
   "last_seen": "2026-12-29",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "The Apple Media Archive",
   "port": 5500
@@ -999,7 +1000,8 @@
   "last_seen": "2026-12-29",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "Hotline Central Hub",
   "port": 5500
@@ -1011,7 +1013,8 @@
   "last_seen": "2026-12-29",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "The Domain of Dubs",
   "port": 5500

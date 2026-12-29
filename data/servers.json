@@ -428,7 +428,8 @@
   "last_seen": "2026-12-29",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "Armageddon Server",
   "port": 5500
@@ -465,6 +466,8 @@
   "host": "23.239.6.7",
   "last_seen": "2026-12-29",
   "listed_by": [
+   "hotline.kicks-ass.net",
+   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "TI99/4a Hotline server",

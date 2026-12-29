@@ -21,6 +21,8 @@
   "host": "129.146.246.38",
   "last_seen": "2026-12-29",
   "listed_by": [
+   "hotline.kicks-ass.net",
+   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "htln",
@@ -32,6 +34,8 @@
   "host": "130.62.225.57",
   "last_seen": "2026-12-29",
   "listed_by": [
+   "hotline.kicks-ass.net",
+   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "24CaFE🍰 ☕️",
@@ -371,6 +375,8 @@
   "host": "192.155.84.58",
   "last_seen": "2026-12-29",
   "listed_by": [
+   "hotline.kicks-ass.net",
+   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "MagicCap City Hotline server",
@@ -422,7 +428,8 @@
   "last_seen": "2026-12-29",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "Armageddon Server",
   "port": 5500
@@ -459,7 +466,8 @@
   "host": "23.239.6.7",
   "last_seen": "2026-12-29",
   "listed_by": [
-   "tracker.preterhuman.net"
+   "hotline.kicks-ass.net",
+   "saddle.dyndns.org"
   ],
   "name": "TI99/4a Hotline server",
   "port": 5500
@@ -688,6 +696,8 @@
   "host": "45.79.82.9",
   "last_seen": "2026-12-29",
   "listed_by": [
+   "hotline.kicks-ass.net",
+   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "Phantasm Phans Hotline server",
@@ -737,8 +747,7 @@
   "last_seen": "2026-12-29",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "MAJOR MAC BACKUP - BRONZE",
   "port": 7777
@@ -750,8 +759,7 @@
   "last_seen": "2026-12-29",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "MAJOR MAC BACKUP - SILVER",
   "port": 8888
@@ -763,8 +771,7 @@
   "last_seen": "2026-12-29",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "MAJOR MAC BACKUP - GOLD",
   "port": 9999
@@ -881,8 +888,7 @@
   "last_seen": "2026-12-29",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "AnteL0pe's Abode",
   "port": 5500
@@ -949,8 +955,7 @@
   "last_seen": "2026-12-29",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "Bob Kiwi's House",
   "port": 5500,
@@ -991,6 +996,8 @@
   "host": "74.208.191.206",
   "last_seen": "2026-12-29",
   "listed_by": [
+   "hotline.kicks-ass.net",
+   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "Hotline Central Hub",

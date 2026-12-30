@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-29T00:09:37Z",
+ "checked_at": "2026-12-30T00:07:25Z",
  "servers": {
   "104.200.25.130:5500": {
    "listed": true,
@@ -189,12 +189,12 @@
   "23.95.32.112:5500": {
    "listed": true,
    "online": true,
-   "users": 0
+   "users": 2
   },
   "24.6.82.54:5500": {
    "listed": true,
    "online": true,
-   "users": 3
+   "users": 1
   },
   "40.160.151.241:5500": {
    "listed": true,
@@ -209,7 +209,7 @@
   "40.160.155.157:5500": {
    "listed": true,
    "online": true,
-   "users": 1
+   "users": 0
   },
   "45.33.105.155:5500": {
    "listed": true,
@@ -279,12 +279,12 @@
   "50.65.99.228:8888": {
    "listed": true,
    "online": true,
-   "users": 13
+   "users": 15
   },
   "50.65.99.228:9999": {
    "listed": true,
    "online": true,
-   "users": 3
+   "users": 4
   },
   "51.222.143.78:5500": {
    "listed": true,
@@ -319,12 +319,12 @@
   "62.116.228.143:5500": {
    "listed": true,
    "online": true,
-   "users": 8
+   "users": 10
   },
   "64.99.118.65:5500": {
    "listed": true,
    "online": true,
-   "users": 4
+   "users": 5
   },
   "66.209.184.244:5500": {
    "listed": true,
@@ -334,7 +334,7 @@
   "71.230.225.128:5500": {
    "listed": true,
    "online": true,
-   "users": 0
+   "users": 1
   },
   "73.163.202.118:5500": {
    "listed": true,

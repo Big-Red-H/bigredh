@@ -889,7 +889,7 @@
   "description": "Looking for Hotline nostalgia? Since 1998 (with 2 huge gaps). | Use a 1.2.3 client ffs | theabode.ath.cx | 1 gbps up/down",
   "first_seen": "2026-09-29",
   "host": "64.99.118.65",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "listed_by": [
    "hotline.kicks-ass.net",
    "saddle.dyndns.org",
@@ -897,6 +897,19 @@
   ],
   "name": "AnteL0pe's Abode",
   "port": 5500
+ },
+ "64.99.118.65:5555": {
+  "description": "If you're not getting into the real server,  try here.",
+  "first_seen": "2026-12-31",
+  "host": "64.99.118.65",
+  "last_seen": "2026-12-31",
+  "listed_by": [
+   "hotline.kicks-ass.net",
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
+  ],
+  "name": "AnteL0pe's Other Abode",
+  "port": 5555
  },
  "66.209.184.244:5500": {
   "description": "'Be curious always, for knowledge will not acquire you, you must acquire it.'  texts, rare and old operating systems, chat, etc. hl.preterhuman.net",
@@ -933,8 +946,6 @@
   "host": "71.230.225.128",
   "last_seen": "2026-12-31",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "HCO3 Network Hotline Server",

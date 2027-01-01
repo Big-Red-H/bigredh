@@ -5,8 +5,6 @@
   "host": "104.200.25.130",
   "last_seen": "2027-01-01",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "Marisa's Apps Hotline Server",
@@ -71,8 +69,6 @@
   "host": "135.148.46.162",
   "last_seen": "2027-01-01",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "Apple Newton Development Tools",
@@ -127,8 +123,6 @@
   "host": "15.204.118.138",
   "last_seen": "2027-01-01",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "Alien Arena FPS Fans",
@@ -140,8 +134,6 @@
   "host": "15.204.118.233",
   "last_seen": "2027-01-01",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "BeOS and Haiku Hotline Server",
@@ -247,8 +239,6 @@
   "host": "158.69.63.199",
   "last_seen": "2027-01-01",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "Opensim City File Archives",
@@ -349,8 +339,6 @@
   "host": "192.155.80.74",
   "last_seen": "2027-01-01",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "Apple ][ Fans",
@@ -388,8 +376,6 @@
   "host": "192.81.129.220",
   "last_seen": "2027-01-01",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "IRC Fans Hotline server",
@@ -428,8 +414,7 @@
   "last_seen": "2027-01-01",
   "listed_by": [
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
+   "saddle.dyndns.org"
   ],
   "name": "Armageddon Server",
   "port": 5500
@@ -440,8 +425,6 @@
   "host": "23.239.3.187",
   "last_seen": "2027-01-01",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "YuGiOh City Hotline server",
@@ -518,8 +501,6 @@
   "host": "40.160.151.241",
   "last_seen": "2027-01-01",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "Hollywood Dev Fans",
@@ -825,8 +806,6 @@
   "host": "51.81.187.128",
   "last_seen": "2027-01-01",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "Empire Directory",
@@ -849,8 +828,6 @@
   "host": "51.81.220.75",
   "last_seen": "2027-01-01",
   "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "TRON Fans Hotline server",
@@ -946,6 +923,8 @@
   "host": "71.230.225.128",
   "last_seen": "2027-01-01",
   "listed_by": [
+   "hotline.kicks-ass.net",
+   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "HCO3 Network Hotline Server",

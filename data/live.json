@@ -1,5 +1,5 @@
 {
- "checked_at": "2027-01-01T00:08:04Z",
+ "checked_at": "2027-01-01T00:31:44Z",
  "servers": {
   "104.200.25.130:5500": {
    "listed": true,
@@ -279,7 +279,7 @@
   "50.65.99.228:8888": {
    "listed": true,
    "online": true,
-   "users": 0
+   "users": 1
   },
   "50.65.99.228:9999": {
    "listed": true,
@@ -379,7 +379,7 @@
   "85.214.130.218:5500": {
    "listed": true,
    "online": true,
-   "users": 3
+   "users": 2
   },
   "96.126.101.62:5500": {
    "listed": true,

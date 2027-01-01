@@ -4,6 +4,8 @@
  "fingerprint": "be443bb7d5994c0353b9399afae86238683f70b2adfe0b33e3a8700c59c62c01",
  "folders": 2197,
  "indexed_at": "2026-11-01T13:58:29Z",
+ "last_attempt": "2027-01-01T15:03:04Z",
+ "last_error": "[Errno 111] Connection refused",
  "name": "Newton City Hotline server",
  "seconds": 2198,
  "server": "158.69.59.24:5500",

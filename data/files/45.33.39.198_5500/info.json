@@ -1,14 +1,14 @@
 {
- "bytes": 1355,
- "files": 3,
- "fingerprint": "af0530940a9d9ed71ce1f9f1459db9adf0ca1c516a09ecb72e6fed7fd239404d",
- "folders": 5,
- "indexed_at": "2026-10-01T14:00:58Z",
+ "bytes": 73771034,
+ "files": 148,
+ "fingerprint": "421e0112448d31b3eb24cb0a7a12f0b3782ed4de484c2da9bd93ee54583a9fd5",
+ "folders": 7,
+ "indexed_at": "2027-01-01T15:03:34Z",
  "name": "PHPBB Hosting Hotline server",
  "previous_addresses": [
   "173.255.246.59:5500"
  ],
- "seconds": 1,
+ "seconds": 8,
  "server": "45.33.39.198:5500",
  "status": "ok"
 }

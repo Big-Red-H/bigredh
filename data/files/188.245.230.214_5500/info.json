@@ -1,9 +1,9 @@
 {
- "bytes": 4050459806,
- "files": 588,
- "fingerprint": "96c0ad23a5207216cae176c814a77e94b8a746690497d1734330fd13c300849f",
+ "bytes": 4057056921,
+ "files": 591,
+ "fingerprint": "e0f9308829554fd3bbfdf831b5481341859b1a4e552e5cf7bb7d5f087c4056f6",
  "folders": 102,
- "indexed_at": "2026-11-01T13:58:29Z",
+ "indexed_at": "2027-01-01T15:03:06Z",
  "name": "VesperNet",
  "seconds": 105,
  "server": "188.245.230.214:5500",

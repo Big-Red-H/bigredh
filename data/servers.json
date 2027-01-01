@@ -58,6 +58,7 @@
   "host": "135.148.121.177",
   "last_seen": "2027-01-01",
   "listed_by": [
+   "hltracker.com",
    "tracker.preterhuman.net"
   ],
   "name": "FlameNet Hotline",
@@ -69,6 +70,7 @@
   "host": "135.148.139.199",
   "last_seen": "2027-01-01",
   "listed_by": [
+   "hltracker.com",
    "hotline.kicks-ass.net",
    "saddle.dyndns.org",
    "tracker.preterhuman.net"
@@ -100,23 +102,6 @@
   ],
   "name": "Twin Peaks Fans",
   "port": 5500
- },
- "148.75.172.147:5500": {
-  "description": "the stickytack server, now also running as D.O.",
-  "first_seen": "2026-09-29",
-  "host": "148.75.172.147",
-  "last_seen": "2027-01-01",
-  "listed_by": [
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
-   "tracker.preterhuman.net"
-  ],
-  "name": "Digital Obsession",
-  "port": 5500,
-  "previous_addresses": [
-   "148.75.172.147:5500",
-   "71.172.38.20:5500"
-  ]
  },
  "15.204.113.251:5500": {
   "description": "All 9,345 files in the Amiga City file area that have been downloaded 1.5 million times!",
@@ -159,6 +144,7 @@
   "host": "15.204.249.60",
   "last_seen": "2027-01-01",
   "listed_by": [
+   "hltracker.com",
    "hotline.kicks-ass.net",
    "saddle.dyndns.org",
    "tracker.preterhuman.net"
@@ -172,6 +158,7 @@
   "host": "15.204.57.161",
   "last_seen": "2027-01-01",
   "listed_by": [
+   "hltracker.com",
    "hotline.kicks-ass.net",
    "saddle.dyndns.org",
    "tracker.preterhuman.net"
@@ -185,6 +172,7 @@
   "host": "15.204.9.52",
   "last_seen": "2027-01-01",
   "listed_by": [
+   "hltracker.com",
    "hotline.kicks-ass.net",
    "saddle.dyndns.org",
    "tracker.preterhuman.net"
@@ -201,6 +189,7 @@
   "host": "15.204.92.16",
   "last_seen": "2027-01-01",
   "listed_by": [
+   "hltracker.com",
    "hotline.kicks-ass.net",
    "saddle.dyndns.org",
    "tracker.preterhuman.net"
@@ -214,8 +203,10 @@
   "host": "15.204.93.91",
   "last_seen": "2027-01-01",
   "listed_by": [
+   "hltracker.com",
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "Palm Fans Hotline server",
   "port": 5500
@@ -226,6 +217,7 @@
   "host": "15.204.95.169",
   "last_seen": "2027-01-01",
   "listed_by": [
+   "hltracker.com",
    "hotline.kicks-ass.net",
    "saddle.dyndns.org",
    "tracker.preterhuman.net"
@@ -277,6 +269,7 @@
   "host": "173.230.150.122",
   "last_seen": "2027-01-01",
   "listed_by": [
+   "hltracker.com",
    "hotline.kicks-ass.net",
    "saddle.dyndns.org",
    "tracker.preterhuman.net"
@@ -304,6 +297,7 @@
   "host": "173.255.214.98",
   "last_seen": "2027-01-01",
   "listed_by": [
+   "hltracker.com",
    "hotline.kicks-ass.net",
    "saddle.dyndns.org",
    "tracker.preterhuman.net"
@@ -317,6 +311,7 @@
   "host": "173.255.218.155",
   "last_seen": "2027-01-01",
   "listed_by": [
+   "hltracker.com",
    "hotline.kicks-ass.net",
    "saddle.dyndns.org",
    "tracker.preterhuman.net"
@@ -330,6 +325,7 @@
   "host": "173.255.248.152",
   "last_seen": "2027-01-01",
   "listed_by": [
+   "hltracker.com",
    "hotline.kicks-ass.net",
    "saddle.dyndns.org",
    "tracker.preterhuman.net"
@@ -343,6 +339,7 @@
   "host": "188.245.230.214",
   "last_seen": "2027-01-01",
   "listed_by": [
+   "hltracker.com",
    "tracker.preterhuman.net"
   ],
   "name": "VesperNet",
@@ -365,6 +362,7 @@
   "host": "192.155.81.82",
   "last_seen": "2027-01-01",
   "listed_by": [
+   "hltracker.com",
    "hotline.kicks-ass.net",
    "saddle.dyndns.org",
    "tracker.preterhuman.net"
@@ -403,6 +401,7 @@
   "host": "192.81.129.7",
   "last_seen": "2027-01-01",
   "listed_by": [
+   "hltracker.com",
    "hotline.kicks-ass.net",
    "saddle.dyndns.org",
    "tracker.preterhuman.net"
@@ -455,6 +454,7 @@
   "host": "23.239.3.217",
   "last_seen": "2027-01-01",
   "listed_by": [
+   "hltracker.com",
    "hotline.kicks-ass.net",
    "saddle.dyndns.org",
    "tracker.preterhuman.net"
@@ -468,8 +468,10 @@
   "host": "23.239.6.7",
   "last_seen": "2027-01-01",
   "listed_by": [
+   "hltracker.com",
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "TI99/4a Hotline server",
   "port": 5500
@@ -480,8 +482,10 @@
   "host": "23.92.25.139",
   "last_seen": "2027-01-01",
   "listed_by": [
+   "hltracker.com",
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "Lutris City Hotline server",
   "port": 5500
@@ -550,8 +554,10 @@
   "host": "40.160.155.157",
   "last_seen": "2027-01-01",
   "listed_by": [
+   "hltracker.com",
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "Classic Macs OSX Hotline server",
   "port": 5500,
@@ -591,6 +597,7 @@
   "host": "45.33.33.43",
   "last_seen": "2027-01-01",
   "listed_by": [
+   "hltracker.com",
    "hotline.kicks-ass.net",
    "saddle.dyndns.org",
    "tracker.preterhuman.net"
@@ -604,6 +611,7 @@
   "host": "45.33.39.198",
   "last_seen": "2027-01-01",
   "listed_by": [
+   "hltracker.com",
    "hotline.kicks-ass.net",
    "saddle.dyndns.org",
    "tracker.preterhuman.net"
@@ -633,6 +641,7 @@
   "host": "45.33.51.51",
   "last_seen": "2027-01-01",
   "listed_by": [
+   "hltracker.com",
    "hotline.kicks-ass.net",
    "saddle.dyndns.org",
    "tracker.preterhuman.net"
@@ -646,6 +655,7 @@
   "host": "45.33.60.245",
   "last_seen": "2027-01-01",
   "listed_by": [
+   "hltracker.com",
    "hotline.kicks-ass.net",
    "saddle.dyndns.org",
    "tracker.preterhuman.net"
@@ -659,6 +669,7 @@
   "host": "45.56.84.209",
   "last_seen": "2027-01-01",
   "listed_by": [
+   "hltracker.com",
    "hotline.kicks-ass.net",
    "saddle.dyndns.org"
   ],
@@ -671,6 +682,7 @@
   "host": "45.79.115.32",
   "last_seen": "2027-01-01",
   "listed_by": [
+   "hltracker.com",
    "hotline.kicks-ass.net",
    "saddle.dyndns.org",
    "tracker.preterhuman.net"
@@ -684,6 +696,7 @@
   "host": "45.79.82.77",
   "last_seen": "2027-01-01",
   "listed_by": [
+   "hltracker.com",
    "hotline.kicks-ass.net",
    "saddle.dyndns.org",
    "tracker.preterhuman.net"
@@ -725,6 +738,7 @@
   "host": "50.116.2.97",
   "last_seen": "2027-01-01",
   "listed_by": [
+   "hltracker.com",
    "hotline.kicks-ass.net",
    "saddle.dyndns.org",
    "tracker.preterhuman.net"
@@ -749,8 +763,10 @@
   "host": "50.65.99.228",
   "last_seen": "2027-01-01",
   "listed_by": [
+   "hltracker.com",
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "MAJOR MAC BACKUP - BRONZE",
   "port": 7777
@@ -761,8 +777,10 @@
   "host": "50.65.99.228",
   "last_seen": "2027-01-01",
   "listed_by": [
+   "hltracker.com",
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "MAJOR MAC BACKUP - SILVER",
   "port": 8888
@@ -773,8 +791,10 @@
   "host": "50.65.99.228",
   "last_seen": "2027-01-01",
   "listed_by": [
+   "hltracker.com",
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "MAJOR MAC BACKUP - GOLD",
   "port": 9999
@@ -785,6 +805,7 @@
   "host": "51.222.143.78",
   "last_seen": "2027-01-01",
   "listed_by": [
+   "hltracker.com",
    "hotline.kicks-ass.net",
    "saddle.dyndns.org"
   ],
@@ -812,6 +833,7 @@
   "host": "51.222.85.183",
   "last_seen": "2027-01-01",
   "listed_by": [
+   "hltracker.com",
    "hotline.kicks-ass.net",
    "saddle.dyndns.org"
   ],
@@ -860,6 +882,7 @@
   "host": "51.81.35.250",
   "last_seen": "2027-01-01",
   "listed_by": [
+   "hltracker.com",
    "hotline.kicks-ass.net",
    "saddle.dyndns.org",
    "tracker.preterhuman.net"
@@ -887,6 +910,7 @@
   "host": "64.99.118.65",
   "last_seen": "2027-01-01",
   "listed_by": [
+   "hltracker.com",
    "hotline.kicks-ass.net",
    "saddle.dyndns.org",
    "tracker.preterhuman.net"
@@ -939,7 +963,7 @@
  },
  "71.172.38.20:5500": {
   "description": "Digital Obsession",
-  "first_seen": "2027-01-01",
+  "first_seen": "2026-09-29",
   "host": "71.172.38.20",
   "last_seen": "2027-01-01",
   "listed_by": [
@@ -949,7 +973,11 @@
    "tracker.preterhuman.net"
   ],
   "name": "Digital Obsession",
-  "port": 5500
+  "port": 5500,
+  "previous_addresses": [
+   "148.75.172.147:5500",
+   "71.172.38.20:5500"
+  ]
  },
  "71.230.225.128:5500": {
   "description": "Classic socializing and sharing, from before social media. Join us! hotline.hco3.xyz .",
@@ -958,8 +986,6 @@
   "last_seen": "2027-01-01",
   "listed_by": [
    "hltracker.com",
-   "hotline.kicks-ass.net",
-   "saddle.dyndns.org",
    "tracker.preterhuman.net"
   ],
   "name": "HCO3 Network Hotline Server",
@@ -971,6 +997,7 @@
   "host": "72.211.238.1",
   "last_seen": "2027-01-01",
   "listed_by": [
+   "hltracker.com",
    "hotline.kicks-ass.net",
    "saddle.dyndns.org",
    "tracker.preterhuman.net"
@@ -986,7 +1013,8 @@
   "listed_by": [
    "hltracker.com",
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "Bob Kiwi's House",
   "port": 5500,
@@ -1001,6 +1029,7 @@
   "host": "74.207.241.148",
   "last_seen": "2027-01-01",
   "listed_by": [
+   "hltracker.com",
    "hotline.kicks-ass.net",
    "saddle.dyndns.org",
    "tracker.preterhuman.net"
@@ -1078,7 +1107,8 @@
   "host": "82.33.17.156",
   "last_seen": "2027-01-01",
   "listed_by": [
-   "hltracker.com"
+   "hltracker.com",
+   "tracker.preterhuman.net"
   ],
   "name": "RetroMac",
   "port": 5500
@@ -1101,6 +1131,7 @@
   "host": "96.126.101.62",
   "last_seen": "2027-01-01",
   "listed_by": [
+   "hltracker.com",
    "hotline.kicks-ass.net",
    "saddle.dyndns.org",
    "tracker.preterhuman.net"

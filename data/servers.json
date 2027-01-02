@@ -13,6 +13,20 @@
    "104.200.25.101:5500"
   ]
  },
+ "107.145.49.90:5500": {
+  "description": "Home of the BadMoon Icon List and bRuTe BoT!!!",
+  "first_seen": "2027-01-02",
+  "host": "107.145.49.90",
+  "last_seen": "2027-01-02",
+  "listed_by": [
+   "hltracker.com",
+   "hotline.kicks-ass.net",
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
+  ],
+  "name": "BadMoon",
+  "port": 5500
+ },
  "109.205.192.199:5500": {
   "description": "DEV Server for Pitbull Pro and its Server and Tracker",
   "first_seen": "2027-01-01",
@@ -58,7 +72,8 @@
   "host": "135.148.121.177",
   "last_seen": "2027-01-02",
   "listed_by": [
-   "hltracker.com"
+   "hltracker.com",
+   "tracker.preterhuman.net"
   ],
   "name": "FlameNet Hotline",
   "port": 5500
@@ -204,7 +219,8 @@
   "listed_by": [
    "hltracker.com",
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "Palm Fans Hotline server",
   "port": 5500
@@ -337,7 +353,8 @@
   "host": "188.245.230.214",
   "last_seen": "2027-01-02",
   "listed_by": [
-   "hltracker.com"
+   "hltracker.com",
+   "tracker.preterhuman.net"
   ],
   "name": "VesperNet",
   "port": 5500
@@ -467,7 +484,8 @@
   "listed_by": [
    "hltracker.com",
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "TI99/4a Hotline server",
   "port": 5500
@@ -480,7 +498,8 @@
   "listed_by": [
    "hltracker.com",
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "Lutris City Hotline server",
   "port": 5500
@@ -551,7 +570,8 @@
   "listed_by": [
    "hltracker.com",
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "Classic Macs OSX Hotline server",
   "port": 5500,
@@ -744,7 +764,7 @@
   "description": "Your Archiving Resource\r'With a particular focus on Macintosh users'",
   "first_seen": "2026-09-29",
   "host": "50.65.99.228",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "listed_by": [
    "tracker.preterhuman.net"
   ],
@@ -759,7 +779,8 @@
   "listed_by": [
    "hltracker.com",
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "MAJOR MAC BACKUP - BRONZE",
   "port": 7777
@@ -772,7 +793,8 @@
   "listed_by": [
    "hltracker.com",
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "MAJOR MAC BACKUP - SILVER",
   "port": 8888
@@ -785,7 +807,8 @@
   "listed_by": [
    "hltracker.com",
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "MAJOR MAC BACKUP - GOLD",
   "port": 9999
@@ -1006,7 +1029,8 @@
   "listed_by": [
    "hltracker.com",
    "hotline.kicks-ass.net",
-   "saddle.dyndns.org"
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
   ],
   "name": "Bob Kiwi's House",
   "port": 5500,
@@ -1099,7 +1123,8 @@
   "host": "82.33.17.156",
   "last_seen": "2027-01-02",
   "listed_by": [
-   "hltracker.com"
+   "hltracker.com",
+   "tracker.preterhuman.net"
   ],
   "name": "RetroMac",
   "port": 5500

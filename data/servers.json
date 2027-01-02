@@ -27,6 +27,20 @@
   "name": "BadMoon",
   "port": 5500
  },
+ "107.145.49.90:5501": {
+  "description": "Home of the BadMoon Icon List and bRuTe BoT!!!",
+  "first_seen": "2027-01-02",
+  "host": "107.145.49.90",
+  "last_seen": "2027-01-02",
+  "listed_by": [
+   "hltracker.com",
+   "hotline.kicks-ass.net",
+   "saddle.dyndns.org",
+   "tracker.preterhuman.net"
+  ],
+  "name": "BadMoon",
+  "port": 5501
+ },
  "109.205.192.199:5500": {
   "description": "DEV Server for Pitbull Pro and its Server and Tracker",
   "first_seen": "2027-01-01",
